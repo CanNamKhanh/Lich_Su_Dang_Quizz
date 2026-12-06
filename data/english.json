@@ -1,0 +1,4777 @@
+[
+  {
+    "id": 1,
+    "chapter": "Chương 1",
+    "q": "What is the color code for a 220Ω 5% resistor?",
+    "opts": [
+      "Red, Red, Brown, Gold",
+      "Orange, Orange, Black, Gold",
+      "Red, Red, Black, Gold",
+      "Red, Red, Brown, Silver"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 2,
+    "chapter": "Chương 1",
+    "q": "If 60J of energy are available for every 15C of charge, what is the voltage?",
+    "opts": ["4V", "60V", "15V", "0.25V"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 3,
+    "chapter": "Chương 1",
+    "q": "An atom's atomic number is determined by the number of:",
+    "opts": ["neutrons minus protons", "protons", "electrons", "neutrons"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 4,
+    "chapter": "Chương 1",
+    "q": "A voltage will influence current only if the circuit is:",
+    "opts": ["open", "insulated", "high resistance", "closed"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 5,
+    "chapter": "Chương 1",
+    "q": "Which resistive component is designed to be temperature sensitive?",
+    "opts": ["Thermistor", "Rheostat", "Potentiometer", "Photoconductive cell"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 6,
+    "chapter": "Chương 1",
+    "q": "Primary batteries, unlike secondary batteries, may be:",
+    "opts": [
+      "charged once",
+      "used once",
+      "recharged over and over",
+      "stored indefinitely"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 7,
+    "chapter": "Chương 1",
+    "q": "In practical applications, battery voltage:",
+    "opts": [
+      "is restored as soon as disconnect occurs",
+      "is lowered as the load increases",
+      "may be stored indefinitely",
+      "will be reduced to zero as power is drawn"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 8,
+    "chapter": "Chương 1",
+    "q": "The negative and positive charge symbols are assigned to the:",
+    "opts": [
+      "proton and electron",
+      "electron and proton",
+      "atom and nucleus",
+      "electron and element"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 9,
+    "chapter": "Chương 1",
+    "q": "A voltmeter is used:",
+    "opts": [
+      "to measure current",
+      "in series with the circuit",
+      "in parallel with the circuit",
+      "to measure coulombs"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 10,
+    "chapter": "Chương 1",
+    "q": "If the current in a circuit equals 0 A, it is likely that the",
+    "opts": [
+      "voltage is too high",
+      "resistance is too low",
+      "circuit has a short",
+      "circuit is open"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 11,
+    "chapter": "Chương 1",
+    "q": "What are the unit and symbol for current?",
+    "opts": ["Ampere, A", "Coulomb, I", "Ampere, Q", "Ampere, I"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 12,
+    "chapter": "Chương 1",
+    "q": "Which part of an atom has no electrical charge?",
+    "opts": ["Electron", "Neutron", "Proton", "All of the above"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 13,
+    "chapter": "Chương 1",
+    "q": "Which voltage source converts chemical energy to electrical energy?",
+    "opts": [
+      "Electrical generator",
+      "Battery",
+      "Solar cell",
+      "Electronic power supply"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 14,
+    "chapter": "Chương 1",
+    "q": "An example of potential energy is:",
+    "opts": ["tea-kettle steam", "a moving vehicle", "the sun", "a battery"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 15,
+    "chapter": "Chương 1",
+    "q": "If 40C of charge flow past a point in 20s, what is the current?",
+    "opts": ["2 A", "0.5 A", "20 A", "40 A"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 16,
+    "chapter": "Chương 1",
+    "q": "Batteries differ from fuel cells in that",
+    "opts": [
+      "a battery is a closed system",
+      "a battery uses hydrogen and oxygen to create electricity",
+      "a battery uses a polymer electrolyte membrane",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 17,
+    "chapter": "Chương 1",
+    "q": "The removal of a non-neutral subatomic particle converts the atom into a:",
+    "opts": ["charged ion", "nucleus", "heavier element", "compound"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 18,
+    "chapter": "Chương 1",
+    "q": "One coulomb passing a point in one second is one:",
+    "opts": ["ampere", "volt", "ohm", "charge"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 19,
+    "chapter": "Chương 1",
+    "q": "In which states a matter may be found?",
+    "opts": [
+      "solid, liquid, or mineral",
+      "solid, gas, or liquid",
+      "mineral, gas, or liquid",
+      "plastic, solid, or gas"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 20,
+    "chapter": "Chương 1",
+    "q": "Material that consists of a mixture of elements is considered to be:",
+    "opts": ["an element", "an ion", "a compound", "a molecule"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 21,
+    "chapter": "Chương 1",
+    "q": "How many valence shell electrons are there in semiconductor atoms?",
+    "opts": ["16", "8", "4", "2"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 22,
+    "chapter": "Chương 1",
+    "q": "When considering conventional current versus electron current flow:",
+    "opts": [
+      "electron current flow came first",
+      "protons move in conventional current flow",
+      "conventional current flow came first",
+      "the direction of current is the same in both methods"
+    ],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 23,
+    "chapter": "Chương 1",
+    "q": "Which unit of charge contains 6.25×10¹⁸ electrons?",
+    "opts": ["An ampere", "A coulomb", "A volt", "A joule"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 24,
+    "chapter": "Chương 1",
+    "q": "A switch is a device that:",
+    "opts": [
+      "short circuits complex circuits",
+      "holds a fuse",
+      "has double poles",
+      "opens or completes a current path"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 25,
+    "chapter": "Chương 1",
+    "q": "The term used to designate electrical pressure is:",
+    "opts": ["voltage", "current", "resistance", "conductance"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 26,
+    "chapter": "Chương 1",
+    "q": "Which electronics material opposes the movement of free electrons?",
+    "opts": ["Conductor", "Insulator", "Semiconductor", "Element"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 27,
+    "chapter": "Chương 1",
+    "q": "Current is considered as the movement of:",
+    "opts": ["electrons", "protons", "charge", "nuclei"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 28,
+    "chapter": "Chương 1",
+    "q": "A lead-acid battery is an example of a",
+    "opts": ["solar cell", "fuel cell", "primary battery", "secondary battery"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 29,
+    "chapter": "Chương 1",
+    "q": "The charge of one coulomb is equal to:",
+    "opts": [
+      "6.24x10⁻¹⁸ electrons",
+      "one ampere",
+      "one second",
+      "6.24x10¹⁸ electrons"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 30,
+    "chapter": "Chương 1",
+    "q": "A basic electric circuit is made up of what components?",
+    "opts": [
+      "A load, a resistor, and a conductive path for current",
+      "A voltage source, a load, and a conductive path for current",
+      "A voltage source, a conductive path for current, and a battery",
+      "A conductive path for current, a battery, and a copper wire"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 31,
+    "chapter": "Chương 1",
+    "q": "An ammeter is used to measure",
+    "opts": ["voltage", "current", "resistance", "All of the above"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 32,
+    "chapter": "Chương 1",
+    "q": "What is the name of the pressure that moves electrons in a closed circuit?",
+    "opts": ["amperes", "ohms", "voltage", "coulombs"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 33,
+    "chapter": "Chương 1",
+    "q": "What is a characteristic of a secondary cell?",
+    "opts": ["rechargeability", "not rechargeable", "a dry cell", "non-liquid"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 34,
+    "chapter": "Chương 1",
+    "q": "What are the basic building blocks that all matter is composed of?",
+    "opts": [
+      "electrons, neutrons, and protons",
+      "two protons for each neutron",
+      "two protons for each electron",
+      "electrons, neutrons, and charged ions"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 35,
+    "chapter": "Chương 1",
+    "q": "If a fluid system is compared to an electrical system, the fluid pump will correspond to a:",
+    "opts": ["conductor", "lamp", "battery", "insulator"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 36,
+    "chapter": "Chương 1",
+    "q": "An element is a substance that is:",
+    "opts": [
+      "varied throughout the entire piece",
+      "used only in electronics",
+      "electrically charged",
+      "found only in its pure form"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 37,
+    "chapter": "Chương 1",
+    "q": "Current is:",
+    "opts": [
+      "the presence of a positive charge",
+      "the abundance of electrons",
+      "the movement of electrons",
+      "the repulsion of electrons"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 38,
+    "chapter": "Chương 1",
+    "q": "What do you call a diagram that shows the electrical connections of a circuit's components?",
+    "opts": [
+      "A schematic diagram",
+      "A pictorial diagram",
+      "A block diagram",
+      "An electrical diagram"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 39,
+    "chapter": "Chương 1",
+    "q": "A short circuit will have:",
+    "opts": [
+      "a small current flow",
+      "a large current flow",
+      "no current flow",
+      "some current flow"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 40,
+    "chapter": "Chương 1",
+    "q": "The basic difference between a fuse and a circuit breaker is",
+    "opts": [
+      "a fuse is slower",
+      "a fuse is reusable",
+      "a circuit breaker is reusable",
+      "a circuit breaker is more reliable"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 41,
+    "chapter": "Chương 1",
+    "q": "Which is the smallest?",
+    "opts": ["atom", "proton", "neutron", "electron"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 42,
+    "chapter": "Chương 1",
+    "q": "A secondary cell generates DC via chemical activity; a primary cell generates DC:",
+    "opts": ["electrically", "thermally", "optically", "chemically"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 43,
+    "chapter": "Chương 1",
+    "q": "Which of the following statements is true?",
+    "opts": [
+      "Unlike charges repel and like charges attract.",
+      "Like charges repel and unlike charges attract.",
+      "Unlike charges attract and like charges attract.",
+      "Like charges repel and unlike charges repel."
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 44,
+    "chapter": "Chương 1",
+    "q": "If an electrical system is compared to a fluid system, the electrical current corresponds to the:",
+    "opts": ["pressure", "pump", "water wheel", "water flow"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 45,
+    "chapter": "Chương 1",
+    "q": "What theorem replaces a complex network with an equivalent circuit containing a source voltage and a series resistance?",
+    "opts": ["Multinetwork", "Norton", "Thevenin", "Superposition"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 46,
+    "chapter": "Chương 1",
+    "q": "In a series–parallel circuit, individual component power dissipations are calculated using:",
+    "opts": [
+      "individual component parameters",
+      "a percent of the voltage division ratio squared",
+      "total current squared multiplied by the resistor values",
+      "a percent of the total power depending on resistor ratios"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 47,
+    "chapter": "Chương 1",
+    "q": "The current flowing through an unloaded voltage divider is called the:",
+    "opts": [
+      "resistor current",
+      "load current",
+      "bleeder current",
+      "voltage current"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 48,
+    "chapter": "Chương 1",
+    "q": "When a Wheatstone bridge is in a balanced condition, the center voltmeter in the bridge will read:",
+    "opts": [
+      "twice the source voltage",
+      "the same as the source voltage",
+      "zero volts",
+      "half the source voltage"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 49,
+    "chapter": "Chương 1",
+    "q": "When a load is connected to a voltage divider, the total resistance of the circuit will:",
+    "opts": ["decrease", "double", "increase", "remain the same"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 50,
+    "chapter": "Chương 1",
+    "q": "With 21V applied, if R1 = 5 ohms, R2 = 35 ohms, and R3 = 14 ohms, what is the current of R2 if R1 is series connected with parallel circuit R2 and R3?",
+    "opts": ["200 mA", "800 mA", "600 mA", "400 mA"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 51,
+    "chapter": "Chương 1",
+    "q": "What is the total resistance of a circuit when R1 (7 kΩ) is in series with a parallel combination of R2 (20 kΩ), R3 (36 kΩ), and R4 (45 kΩ)?",
+    "opts": ["4 kΩ", "17 kΩ", "41 kΩ", "108 kΩ"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 52,
+    "chapter": "Chương 1",
+    "q": "When placed into a circuit, how are electronic components usually connected?",
+    "opts": [
+      "positive terminal to positive terminal",
+      "in parallel",
+      "as a combination of series and parallel",
+      "in series"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 53,
+    "chapter": "Chương 1",
+    "q": "If a Wheatstone bridge is balanced, a voltmeter in the center of the bridge will read:",
+    "opts": [
+      "the same as the source voltage",
+      "half the source voltage",
+      "zero volts",
+      "twice the source voltage"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 54,
+    "chapter": "Chương 1",
+    "q": "The first goal to accomplish in analyzing a complex series-parallel circuit is to",
+    "opts": [
+      "equate all parallel components",
+      "equate all series components",
+      "solve for all the voltage drops",
+      "solve for the total current and resistance"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 55,
+    "chapter": "Chương 1",
+    "q": "If R1 is in series with parallel connected to R2 and R3, what happens to total current if R2 opens?",
+    "opts": ["increases", "decreases", "remains the same", "cannot tell"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 56,
+    "chapter": "Chương 1",
+    "q": "The first goal(s) to accomplish in analyzing a complex series–parallel circuit is to:",
+    "opts": [
+      "equate all parallel components",
+      "equate all series components",
+      "solve for all the voltage drops",
+      "solve for the total current and resistance"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 57,
+    "chapter": "Chương 1",
+    "q": "If a series–parallel circuit has all 30-ohm resistors, what is the total resistance when R1 is in series with a parallel circuit consisting of R2 and R3?",
+    "opts": ["10 ohms", "20 ohms", "45 ohms", "90 ohms"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 58,
+    "chapter": "Chương 1",
+    "q": "Components or combinations of components with common currents, in a series– parallel circuit, are in:",
+    "opts": [
+      "parallel with each other",
+      "series with each other",
+      "either series or parallel with each other",
+      "none of the above"
+    ],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 59,
+    "chapter": "Chương 1",
+    "q": "What determines if resistor connections are in series, parallel, or series–parallel?",
+    "opts": [
+      "the voltage source",
+      "the power source",
+      "resistance",
+      "current flow"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 60,
+    "chapter": "Chương 1",
+    "q": "If R1 is in series with a parallel combination of R2, R3, and R4, when the resistance value of R2 increases, the voltage across R3 will",
+    "opts": ["increase", "decrease", "remain the same", "Cannot tell"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 61,
+    "chapter": "Chương 2",
+    "q": "A Wheatstone bridge can be used to determine an unknown",
+    "opts": ["current", "resistance", "power", "voltage"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 62,
+    "chapter": "Chương 2",
+    "q": "In a series–parallel circuit consisting of R1 and R2 in series and connected in parallel with R3, if R1 opens, then R2's voltage will:",
+    "opts": ["increase", "decrease", "remain the same", "cannot tell"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 63,
+    "chapter": "Chương 2",
+    "q": "With 6V applied, what is the voltage across R2 of a parallel combination of R2 (1 kΩ), R3 (2 kΩ), and R4 (1 kΩ) in series with R1, whose value is 2 kΩ?",
+    "opts": ["1 V", "3 V", "5 V", "6 V"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 64,
+    "chapter": "Chương 2",
+    "q": "What is the power dissipated by R1, R2, and R3?",
+    "opts": [
+      "P1 = 0.13 W, P2 = 0.26 W, P3 = 0.12 W",
+      "P1 = 0.26 W, P2 = 0.52 W, P3 = 0.23 W",
+      "P1 = 0.52 W, P2 = 0.92 W, P3 = 0.46 W",
+      "P1 = 1.04 W, P2 = 1.84 W, P3 = 0.92 W"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 65,
+    "chapter": "Chương 2",
+    "q": "In the given circuit, what is RUNK equal to if RV must be adjusted to 1,232Ω in order to balance the bridge?",
+    "opts": [
+      "220 Ω",
+      "6,899 Ω",
+      "1,232 Ω",
+      "More information is needed in order to find RUNK."
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 66,
+    "chapter": "Chương 2",
+    "q": "What is the applied voltage for a series RLC circuit when IT = 3 mA, VL = 30 V, VC = 18 V, and R = 1000 ohms?",
+    "opts": ["3.00 V", "12.37 V", "34.98 V", "48.00 V"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 67,
+    "chapter": "Chương 2",
+    "q": "In a parallel RLC circuit, which value may always be used as a vector reference?",
+    "opts": ["current", "reactance", "resistance", "voltage"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 68,
+    "chapter": "Chương 2",
+    "q": "How much current will flow in a 100 Hz series RLC circuit if VS = 20 V, RT = 66 ohms, and XT = 47 ohms?",
+    "opts": ["1.05 A", "303 mA", "247 mA", "107 mA"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 69,
+    "chapter": "Chương 2",
+    "q": "What is the Q (Quality factor) of a series circuit that resonates at 6 kHz, has equal reactance of 4 kilo-ohms each, and a resistor value of 50 ohms?",
+    "opts": ["0.001", "50", "80", "4.0"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 70,
+    "chapter": "Chương 2",
+    "q": "What is the range between f1 and f2 of an RLC circuit that resonates at 150 kHz and has a Q of 30?",
+    "opts": [
+      "100.0 kHz to 155.0 kHz",
+      "147.5 kHz to 152.5 kHz",
+      "4500 kHz to 295.5 kHz",
+      "149,970 Hz to 150,030 Hz"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 71,
+    "chapter": "Chương 2",
+    "q": "What effect will a parallel tank have upon final filter current?",
+    "opts": [
+      "very little",
+      "The bandpass frequencies will change.",
+      "The frequency cutoff will change.",
+      "The impedance will block output."
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 72,
+    "chapter": "Chương 2",
+    "q": "When a parallel circuit resonates it is said to:",
+    "opts": ["flywheel", "oscillate", "both of the above", "none of the above"],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 72,
+    "chapter": "Chương 2",
+    "q": "Series RLC voltage or impedance totals must be calculated by:",
+    "opts": [
+      "subtracting the values",
+      "graphing the angles",
+      "adding vectors",
+      "multiplying the values"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 73,
+    "chapter": "Chương 2",
+    "q": "When XC = XL the circuit:",
+    "opts": [
+      "draws maximum current",
+      "applied voltage is zero",
+      "is at resonance",
+      "draws minimum current"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 74,
+    "chapter": "Chương 2",
+    "q": "How much current will flow in a series RLC circuit when VT=100 V, XL=160Ω, XC = 80Ω, and R = 60Ω?",
+    "opts": ["1 A", "1 mA", "6.28 A", "10 A"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 75,
+    "chapter": "Chương 2",
+    "q": "When a full band of frequencies is allowed to pass through a filter circuit to the output, the resonant circuit is called a:",
+    "opts": [
+      "low-pass filter",
+      "high-pass filter",
+      "band-stop filter",
+      "bandpass filter"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 76,
+    "chapter": "Chương 2",
+    "q": "At resonance, the term bandwidth includes all frequencies that allow what percentage of maximum current to flow?",
+    "opts": ["50", "62.3", "70.7", "95.3"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 77,
+    "chapter": "Chương 2",
+    "q": "What is the true power consumed in a 30V series RLC circuit if Z = 20 ohms and R = 10 ohms?",
+    "opts": ["15.0 watts", "22.5 watts", "30.0 watts", "45.0 watts"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 78,
+    "chapter": "Chương 2",
+    "q": "What is the current phase angle for a parallel RLC circuit when IL = 15.3 A, IC = 0.43 A, and IR = 3.5 A?",
+    "opts": ["76.7 degrees", "–4.25 degrees", "88.8 degrees", "–76.7 degrees"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 79,
+    "chapter": "Chương 2",
+    "q": "At any resonant frequency, what voltage is measured across the two series reactive components?",
+    "opts": ["applied", "reactive", "zero", "inductive and capacitive"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 80,
+    "chapter": "Chương 2",
+    "q": "What is the range between f1 and f2 of an RLC circuit that resonates at 150 kHz and has a Q of 30?",
+    "opts": [
+      "100.0 kHz to 155.0 kHz",
+      "147.5 kHz to 152.5 kHz",
+      "4500 kHz to 295.5 kHz",
+      "149,970 Hz to 150,030 Hz"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 81,
+    "chapter": "Chương 2",
+    "q": "At any resonant frequency, what net voltage is measured across the two series reactive components?",
+    "opts": [
+      "Applied voltage",
+      "Reactive voltage",
+      "Zero voltage",
+      "VL + VC voltage"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 82,
+    "chapter": "Chương 2",
+    "q": "If the bandwidth of a filter increases:",
+    "opts": [
+      "Q decreases",
+      "the roll-off rate increases",
+      "the half-power frequency decreases",
+      "the center frequency decreases"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 83,
+    "chapter": "Chương 2",
+    "q": "Series RLC impedance or voltage totals must always be calculated by",
+    "opts": [
+      "adding values vectorially",
+      "graphing the angles",
+      "multiplying the values",
+      "subtracting the values"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 84,
+    "chapter": "Chương 2",
+    "q": "What is the total impedance of a 60 Hz series RLC circuit when XL = 7.5 ohms, XC = 265.3 ohms, and R = 33 ohms?",
+    "opts": ["257.8 ohms", "259.9 ohms", "290.8 ohms", "1989.75 ohms"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 85,
+    "chapter": "Chương 2",
+    "q": "What is the high cutoff frequency for an RLC circuit that resonates at 2000 Hz and has a bandwidth of 250 Hz?",
+    "opts": ["2125 Hz", "2250 Hz", "1750 Hz", "8.0 Hz"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 86,
+    "chapter": "Chương 2",
+    "q": "Current in a series RLC circuit may always be used as:",
+    "opts": ["a leading vector", "a reference", "an angle", "a lagging vector"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 87,
+    "chapter": "Chương 2",
+    "q": "What is the approximate phase angle in a series RLC circuit when VC = 117 V, VR = 14.5V, and VL = 3.3V?",
+    "opts": [
+      "–45.0 degrees",
+      "–82.7 degrees",
+      "–90.0 degrees",
+      "–172.7 degrees"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 88,
+    "chapter": "Chương 2",
+    "q": "Which statement best describes reactance in a series RLC circuit?",
+    "opts": [
+      "Capacitive reactance is always dominant.",
+      "Inductive reactance is always dominant.",
+      "Resistance is always dominant.",
+      "The larger of the two reactances is dominant."
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 89,
+    "chapter": "Chương 2",
+    "q": "What is the band pass (F1 – F2) of an RLC filter that resonates at 150 kHz and has a coil Q of 30?",
+    "opts": [
+      "100.0 kHz to 155.0 kHz",
+      "147.5 kHz to 152.5 kHz",
+      "295.5 kHz to 4500 kHz",
+      "149,970 Hz to 150,030 Hz"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 90,
+    "chapter": "Chương 2",
+    "q": "What would be the power factor for an RLC circuit that acts inductively?",
+    "opts": ["+90 degrees leading", "one", "zero", "–90 degrees lagging"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 91,
+    "chapter": "Chương 2",
+    "q": "Voltage lags current in an RLC circuit when it acts:",
+    "opts": ["capacitively", "resistively", "inductively", "resonantly"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 92,
+    "chapter": "Chương 2",
+    "q": "What is a varistor?",
+    "opts": [
+      "a voltage-dependent resistor",
+      "a voltage-dependent diode",
+      "a current-dependent resistor",
+      "a current-dependent diode"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 93,
+    "chapter": "Chương 2",
+    "q": "Which type of transformer is required to create a 180 degree input to a rectifier?",
+    "opts": [
+      "center-tapped secondary",
+      "step-down secondary",
+      "stepped-up secondary",
+      "split winding primary"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 94,
+    "chapter": "Chương 2",
+    "q": "What circuit activity may shift a characteristic curve so that diode operating points are different?",
+    "opts": [
+      "higher power (heat)",
+      "higher resistance",
+      "lower voltage",
+      "lower current"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 95,
+    "chapter": "Chương 2",
+    "q": "The DC current through each diode in a bridge rectifier equals:",
+    "opts": [
+      "the load current",
+      "half the dc load current",
+      "twice the dc load current",
+      "one-fourth the dc load current"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 96,
+    "chapter": "Chương 2",
+    "q": "When matching polarity connections have been made and the potential difference (PD) is above 0.7 V, the diode is considered to be:",
+    "opts": [
+      "not working",
+      "forward biased",
+      "reverse biased",
+      "an open switch"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 97,
+    "chapter": "Chương 2",
+    "q": "In a power supply diagram, which block indicates a smooth dc output?",
+    "opts": ["transformer", "filter", "rectifier", "regulator"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 98,
+    "chapter": "Chương 2",
+    "q": "If a 169.7V half-wave peak has an average voltage of 54 V, what is the average of two full-wave peaks?",
+    "opts": ["119.9 V", "108.0 V", "115.7 V", "339.4 V"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 99,
+    "chapter": "Chương 2",
+    "q": "The characteristic curve for the complex model of a silicon diode shows that",
+    "opts": [
+      "the barrier potential is 0 V",
+      "the barrier potential stays fixed at 0.7 V",
+      "the barrier potential increases slightly with an increase in current",
+      "the barrier potential decreases slightly with an increase in current"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 100,
+    "chapter": "Chương 2",
+    "q": "Since diodes are destroyed by excessive current, circuits must have:",
+    "opts": [
+      "higher voltage sources",
+      "current limiting resistors",
+      "more dopants",
+      "higher current sources"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 101,
+    "chapter": "Chương 2",
+    "q": "A diode for which you can change the reverse bias, and thus vary the capacitance is called a",
+    "opts": [
+      "varactor diode",
+      "tunnel diode",
+      "zener diode",
+      "switching diode"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 102,
+    "chapter": "Chương 2",
+    "q": "A filtered full-wave rectifier voltage has a smaller ripple than does a half-wave rectifier voltage for the same load resistance and capacitor values because:",
+    "opts": [
+      "there is a shorter time between peaks",
+      "there is a longer time between peaks",
+      "the larger the ripple, the better the filtering action",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 103,
+    "chapter": "Chương 2",
+    "q": "Testing a good diode with an ohmmeter should indicate",
+    "opts": [
+      "high resistance when forward or reverse biased",
+      "low resistance when forward or reverse biased",
+      "high resistance when reverse biased and low resistance when forward biased",
+      "high resistance when forward biased and low resistance when reverse biased"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 104,
+    "chapter": "Chương 2",
+    "q": "The peak inverse voltage (PIV) across a nonconducting diode in a bridge rectifier equals approximately:",
+    "opts": [
+      "half the peak secondary voltage",
+      "twice the peak secondary voltage",
+      "the peak value of the secondary voltage",
+      "four times the peak value of the secondary voltage"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 105,
+    "chapter": "Chương 2",
+    "q": "Electrons in the outermost orbit or shell of an atom are called",
+    "opts": [
+      "free electrons",
+      "negative ions",
+      "valence electrons",
+      "conduction band electrons"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 106,
+    "chapter": "Chương 2",
+    "q": "Shunting the AC component away from the load is the task of a:",
+    "opts": ["transformer", "filter", "regulator", "rectifier"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 107,
+    "chapter": "Chương 2",
+    "q": "A pn junction allows current flow when",
+    "opts": [
+      "the p-type material is more positive than the n-type material",
+      "the n-type material is more positive than the p-type material",
+      "both the n-type and p-type materials have the same potential",
+      "there is no potential on the n-type or p-type materials"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 108,
+    "chapter": "Chương 2",
+    "q": "When a diode is forward biased, the voltage across it",
+    "opts": [
+      "is directly proportional to the current",
+      "is inversely proportional to the current",
+      "is directly proportional to the source voltage",
+      "remains approximately the same"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 109,
+    "chapter": "Chương 2",
+    "q": "Why is heat produced in a diode?",
+    "opts": [
+      "due to current passing through the diode",
+      "due to voltage across the diode",
+      "due to the power rating of the diode",
+      "due to the PN junction of the diode"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 110,
+    "chapter": "Chương 2",
+    "q": "The arrow in the schematic symbol of a diode points to",
+    "opts": [
+      "the n-type material, which is called the anode",
+      "the n-type material, which is called the cathode",
+      "the p-type material, which is called the anode",
+      "the p-type material, which is called the cathode"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 111,
+    "chapter": "Chương 2",
+    "q": "The diode schematic arrow points to the:",
+    "opts": [
+      "trivalent-doped material",
+      "positive axial lead",
+      "anode lead",
+      "cathode lead"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 112,
+    "chapter": "Chương 2",
+    "q": "When checking a diode, low resistance readings both ways indicate the diode is:",
+    "opts": ["open", "satisfactory", "faulty", "not the problem"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 113,
+    "chapter": "Chương 2",
+    "q": "In a diode schematic, the anode is represented by a(n):",
+    "opts": ["triangle", "vertical line", "zig-zag line", "element indicator"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 114,
+    "chapter": "Chương 2",
+    "q": "An IC regulator receives an overload; it will:",
+    "opts": [
+      "shut down",
+      "compensate for heat",
+      "provide more voltage",
+      "sample and adjust"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 115,
+    "chapter": "Chương 2",
+    "q": "With full-wave rectification, current through the load resistor must be:",
+    "opts": [
+      "in opposite directions",
+      "to the external load",
+      "from the reverse biased diode",
+      "in the same direction"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 116,
+    "chapter": "Chương 2",
+    "q": "A characteristic curve is the result of a current versus voltage plot of diode activity, which begins at the:",
+    "opts": ["3rd quadrant", "current plot", "graph origin", "voltage plot"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 117,
+    "chapter": "Chương 2",
+    "q": "Rectifier output polarity depends upon:",
+    "opts": [
+      "cycles of input",
+      "capacitor polarity",
+      "half or full wave",
+      "diode installation"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 118,
+    "chapter": "Chương 2",
+    "q": "With a 12V supply, a silicon diode, and a 370-ohm resistor in series, what voltage will be dropped across the diode?",
+    "opts": ["0.3 V", "0.7 V", "0.9 V", "1.4 V"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 119,
+    "chapter": "Chương 2",
+    "q": "If the frequency of the applied ac signal to a half-wave rectifier is 60 Hz, the frequency of the pulsating dc output will be",
+    "opts": ["30 pps", "60 pps", "90 pps", "120 pps"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 120,
+    "chapter": "Chương 2",
+    "q": "Thermal shutdown occurs in an IC regulator if:",
+    "opts": [
+      "power dissipation is too high",
+      "internal temperature is too high",
+      "current through the device is too high",
+      "load resistance increases"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 121,
+    "chapter": "Chương 3",
+    "q": "The conduction band is closest to the valence band in",
+    "opts": [
+      "semiconductors",
+      "conductors",
+      "insulators",
+      "The distance is the same for all of the above."
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 122,
+    "chapter": "Chương 3",
+    "q": "What is the percent of regulation if Vnl = 20 V and Vfl = 19.8 V?",
+    "opts": ["0%", "1%", "0.1%", "5%"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 123,
+    "chapter": "Chương 3",
+    "q": "With a half-wave rectified voltage across the load resistor, load current flows for what part of a cycle?",
+    "opts": ["0 degrees", "90 degrees", "180 degrees", "360 degrees"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 124,
+    "chapter": "Chương 3",
+    "q": "Which of the following circuits would require the least amount of filtering?",
+    "opts": [
+      "A half-wave rectifier",
+      "A full-wave rectifier",
+      "A bridge rectifier",
+      "A full-wave rectifier and a bridge rectifier"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 125,
+    "chapter": "Chương 3",
+    "q": "The voltage where current may start to flow in a reverse-biased pn junction is called the",
+    "opts": [
+      "breakdown voltage",
+      "barrier potential",
+      "forward voltage",
+      "biasing voltage"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 126,
+    "chapter": "Chương 3",
+    "q": "Providing a constant output regardless of ac input or load resistance changes is the function of a:",
+    "opts": ["transformer", "filter", "regulator", "rectifier"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 127,
+    "chapter": "Chương 3",
+    "q": "When a diode is destroyed it has infinite impedance. When damaged by heat it will probably:",
+    "opts": ["short", "conduct more", "conduct less", "open"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 128,
+    "chapter": "Chương 3",
+    "q": "The area at the junction of p-type and n-type materials that has lost its majority carriers is called the",
+    "opts": ["barrier potential", "depletion region", "n region", "p region"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 129,
+    "chapter": "Chương 3",
+    "q": "DC power should be connected to forward bias a diode as follows:",
+    "opts": [
+      "– anode, + cathode",
+      "– cathode, – anode",
+      "+ anode, – cathode",
+      "+ cathode, + anode"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 130,
+    "chapter": "Chương 3",
+    "q": "At any given time in an intrinsic piece of semiconductor material at room temperature",
+    "opts": [
+      "electrons drift randomly",
+      "recombination occurs",
+      "holes are created",
+      "All of the above"
+    ],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 131,
+    "chapter": "Chương 3",
+    "q": "In a power supply diagram, which block indicates a pulsating dc output?",
+    "opts": ["transformer", "filter", "rectifier", "regulator"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 132,
+    "chapter": "Chương 3",
+    "q": "List three diode packages:",
+    "opts": [
+      "clip package, DIP, small current package",
+      "DIP, small current package, large current package",
+      "small current package, large current package, and SIP",
+      "small current package, large current package, clip package"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 133,
+    "chapter": "Chương 3",
+    "q": "The mimicking of an open/closed switch by a diode allows alternating current to be:",
+    "opts": ["rectified", "regulated", "controlled", "attenuated"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 134,
+    "chapter": "Chương 3",
+    "q": "When does maximum power transfer happen from the source to the load?",
+    "opts": [
+      "When the source resistance is greater than the load resistance",
+      "When the source resistance is less than the load resistance",
+      "When there is negligible source resistance",
+      "When the source resistance equals the load resistance"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 135,
+    "chapter": "Chương 3",
+    "q": "A transformer is plugged into a 120 V rms source and has a primary current of 300 mA rms. The secondary is providing 18 V across a 10Ω load. What is the efficiency of the transformer?",
+    "opts": ["88%", "90%", "92%", "95%"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 136,
+    "chapter": "Chương 3",
+    "q": "The coefficient of coupling between two coils is 0.45. The first coil has an inductance of 75 mH and the second coil has an inductance of 105 mH. What is the mutual inductance between the coils?",
+    "opts": ["3.54 mH", "7.88 mH", "39.9 mH", "189.3 mH"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 137,
+    "chapter": "Chương 3",
+    "q": "Increasing the number of turns of wire on the secondary of a transformer will",
+    "opts": [
+      "increase the secondary current",
+      "decrease the secondary current",
+      "have no effect on the secondary current",
+      "increase the primary current"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 138,
+    "chapter": "Chương 3",
+    "q": "What is the turns ratio of the transformer needed to match a 1 kΩ source resistance to a 160Ω load?",
+    "opts": ["2.5:1", "0.4:1", "6.25:1", "16:1"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 139,
+    "chapter": "Chương 3",
+    "q": "The transformer turns ratio determines",
+    "opts": [
+      "the ratio of primary and secondary voltages",
+      "the ratio of primary and secondary currents",
+      "the reflected impedance",
+      "all of the above"
+    ],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 140,
+    "chapter": "Chương 3",
+    "q": "Mutual induction is dependent on",
+    "opts": [
+      "winding ratios",
+      "output polarities",
+      "dc voltage levels",
+      "current changes"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 141,
+    "chapter": "Chương 3",
+    "q": "A special transformer used to convert unbalanced signals to balanced signals is the",
+    "opts": [
+      "balun",
+      "autotransformer",
+      "center-tapped transformer",
+      "step-across transformer"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 142,
+    "chapter": "Chương 3",
+    "q": "If the primary power of an ideal transformer having a 2:1 voltage ratio is 100 W, the secondary power is",
+    "opts": ["100 W", "50 W", "75 W", "200 W"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 143,
+    "chapter": "Chương 3",
+    "q": "A transformer has",
+    "opts": [
+      "primary and secondary windings, both of which are considered inputs",
+      "primary and secondary windings, both of which are considered outputs",
+      "a primary winding used as an output and a secondary winding used as an input",
+      "a primary winding used as an input and a secondary winding used as an output"
+    ],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 144,
+    "chapter": "Chương 3",
+    "q": "When referring to instruction words, a mnemonic is:",
+    "opts": [
+      "a short abbreviation for the operand address",
+      "a short abbreviation for the operation to be performed",
+      "a short abbreviation for the data word stored at the operand address",
+      "shorthand for machine language"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 145,
+    "chapter": "Chương 3",
+    "q": "What is the difference between mnemonic codes and machine codes?",
+    "opts": [
+      "There is no difference.",
+      "Machine codes are in binary, mnemonic codes are in shorthand English.",
+      "Machine codes are in shorthand English, mnemonic codes are in binary.",
+      "Machine codes are in shorthand English, mnemonic codes are a high-level language."
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 146,
+    "chapter": "Chương 3",
+    "q": "Which bus is bidirectional?",
+    "opts": ["data bus", "control bus", "address bus", "multiplexed bus"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 147,
+    "chapter": "Chương 3",
+    "q": "The software used to drive microprocessor-based systems is called:",
+    "opts": [
+      "assembly language programs",
+      "firmware",
+      "BASIC interpreter instructions",
+      "flowchart instructions"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 148,
+    "chapter": "Chương 3",
+    "q": "A microprocessor unit, a memory unit, and an input/output unit form a:",
+    "opts": ["CPU", "compiler", "microcomputer", "ALU"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 149,
+    "chapter": "Chương 3",
+    "q": "How many buses are connected as part of the 8085 microprocessor?",
+    "opts": ["2", "3", "5", "8"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 150,
+    "chapter": "Chương 3",
+    "q": "Which of the following is NOT a computer bus?",
+    "opts": ["data bus", "timer bus", "control bus", "address bus"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 151,
+    "chapter": "Chương 3",
+    "q": "The technique of assigning a memory address to each I/O device in the SAM system is called:",
+    "opts": ["wired I/O", "I/O mapping", "dedicated I/O", "memory-mapped I/O"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 152,
+    "chapter": "Chương 3",
+    "q": "How many bits are used in the data bus?",
+    "opts": ["7", "8", "9", "16"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 153,
+    "chapter": "Chương 3",
+    "q": "A port can be:",
+    "opts": [
+      "strictly for input",
+      "strictly for output",
+      "bidirectional",
+      "all the above"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 154,
+    "chapter": "Chương 3",
+    "q": "Which of the following is not a basic element within the microprocessor?",
+    "opts": [
+      "microcontroller",
+      "arithmetic-logic unit (ALU)",
+      "temporary register",
+      "accumulator"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 155,
+    "chapter": "Chương 3",
+    "q": "How many bits are used in the address bus?",
+    "opts": ["7", "8", "9", "16"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 156,
+    "chapter": "Chương 3",
+    "q": "Exceptions to the 8085 microprocessor normal operation are called:",
+    "opts": [
+      "jump instructions",
+      "decoding",
+      "interrupts",
+      "jump instructions or interrupts"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 157,
+    "chapter": "Chương 3",
+    "q": "Which of the following is a type of error associated with digital-to-analog converters (DACs)?",
+    "opts": [
+      "nonmonotonic error",
+      "incorrect output codes",
+      "offset error",
+      "nonmonotonic and offset error"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 158,
+    "chapter": "Chương 3",
+    "q": "A 4-bit R/2R digital-to-analog (DAC) converter has a reference of 5 volts. What is the analog output for the input code 0101.",
+    "opts": ["0.3125 V", "3.125 V", "0.78125 V", "–3.125 V"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 159,
+    "chapter": "Chương 3",
+    "q": "A binary-weighted digital-to-analog converter has an input resistor of 100 kΩ. If the resistor is connected to a 5 V source, the current through the resistor is:",
+    "opts": ["50 µA", "5 mA", "500 µA", "50 mA"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 160,
+    "chapter": "Chương 3",
+    "q": "What is the resolution of a digital-to-analog converter (DAC)?",
+    "opts": [
+      "It is the comparison between the actual output of the converter and its expected output.",
+      "It is the deviation between the ideal straight-line output and the actual output of the converter.",
+      "It is the smallest analog output change that can occur as a result of an increment in the digital input.",
+      "It is its ability to resolve between forward and reverse steps when sequenced over its entire range."
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 161,
+    "chapter": "Chương 3",
+    "q": "The practical use of binary-weighted digital-to-analog converters is limited to:",
+    "opts": [
+      "R/2R ladder D/A converters",
+      "4-bit D/A converters",
+      "8-bit D/A converters",
+      "op-amp comparators"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 162,
+    "chapter": "Chương 3",
+    "q": "The difference between analog voltage represented by two adjacent digital codes, or the analog step size, is the:",
+    "opts": ["quantization", "accuracy", "resolution", "monotonicity"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 163,
+    "chapter": "Chương 3",
+    "q": "The primary disadvantage of the flash analog-to digital converter (ADC) is that:",
+    "opts": [
+      "it requires the input voltage to be applied to the inputs simultaneously",
+      "a long conversion time is required",
+      "a large number of output lines is required to simultaneously decode the input voltage",
+      "a large number of comparators is required to represent a reasonable sized binary number"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 164,
+    "chapter": "Chương 3",
+    "q": "A binary-weighted digital-to-analog converter has a feedback resistor, Rf, of 12 kΩ. If 50 µA of current is through the resistor, the voltage out of the circuit is:",
+    "opts": ["0.6 V", "-0.6 V", "0.1 V", "-0.1 V"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 165,
+    "chapter": "Chương 3",
+    "q": "What is the major advantage of the R/2R ladder digital-to-analog (DAC), as compared to a binary-weighted digital-to-analog DAC converter?",
+    "opts": [
+      "It only uses two different resistor values.",
+      "It has fewer parts for the same number of inputs.",
+      "Its operation is much easier to analyze.",
+      "The virtual ground is eliminated and the circuit is therefore easier to understand and troubleshoot."
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 166,
+    "chapter": "Chương 3",
+    "q": "The resolution of a 0–5 V 6-bit digital-to-analog converter (DAC) is:",
+    "opts": ["63%", "64%", "1.56%", "15.6%"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 167,
+    "chapter": "Chương 3",
+    "q": "In a flash analog-to-digital converter, the output of each comparator is connected to an input of a:",
+    "opts": ["decoder", "priority encoder", "multiplexer", "demultiplexer"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 168,
+    "chapter": "Chương 3",
+    "q": "Which is not an analog-to-digital (ADC) conversion error?",
+    "opts": [
+      "differential nonlinearity",
+      "missing code",
+      "incorrect code",
+      "offset"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 169,
+    "chapter": "Chương 3",
+    "q": "Sample-and-hold circuits in analog-to digital converters (ADCs) are designed to:",
+    "opts": [
+      "sample and hold the output of the binary counter during the conversion process",
+      "stabilize the comparator's threshold voltage during the conversion process",
+      "stabilize the input analog signal during the conversion process",
+      "sample and hold the D/A converter staircase waveform during the conversion process"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 170,
+    "chapter": "Chương 3",
+    "q": "An ideal operational amplifier has",
+    "opts": [
+      "infinite output impedance",
+      "zero input impedance",
+      "infinite bandwidth",
+      "All of the above"
+    ],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 171,
+    "chapter": "Chương 3",
+    "q": "Another name for a unity gain amplifier is:",
+    "opts": [
+      "difference amplifier",
+      "comparator",
+      "single ended",
+      "voltage follower"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 172,
+    "chapter": "Chương 3",
+    "q": "The open-loop voltage gain (Aol) of an op-amp is the",
+    "opts": [
+      "external voltage gain the device is capable of",
+      "internal voltage gain the device is capable of",
+      "most controlled parameter",
+      "same as Acl"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 173,
+    "chapter": "Chương 3",
+    "q": "A series dissipative regulator is an example of a:",
+    "opts": [
+      "linear regulator",
+      "switching regulator",
+      "shunt regulator",
+      "dc-to-dc converter"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 175,
+    "chapter": "Chương 3",
+    "q": "A noninverting closed-loop op-amp circuit generally has a gain factor:",
+    "opts": ["less than one", "greater than one", "of zero", "equal to one"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 176,
+    "chapter": "Chương 3",
+    "q": "In order for an output to swing above and below a zero reference, the op-amp circuit requires:",
+    "opts": [
+      "a resistive feedback network",
+      "zero offset",
+      "a wide bandwidth",
+      "a negative and positive supply"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 177,
+    "chapter": "Chương 3",
+    "q": "Op-amps used as high- and low-pass filter circuits employ which configuration?",
+    "opts": ["noninverting", "comparator", "open-loop", "inverting"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 178,
+    "chapter": "Chương 3",
+    "q": "If ground is applied to the (+) terminal of an inverting op-amp, the (–) terminal will:",
+    "opts": [
+      "not need an input resistor",
+      "be virtual ground",
+      "have high reverse current",
+      "not invert the signal"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 179,
+    "chapter": "Chương 3",
+    "q": "An astable multivibrator is also known as a:",
+    "opts": [
+      "one-shot multivibrator",
+      "free-running multivibrator",
+      "bistable multivibrator",
+      "monostable multivibrator"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 180,
+    "chapter": "Chương 3",
+    "q": "With negative feedback, the returning signal:",
+    "opts": [
+      "aids the input signal",
+      "is proportional to output current",
+      "opposes the input signal",
+      "is proportional to differential voltage gain"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 181,
+    "chapter": "Chương 4",
+    "q": "What starts a free-running multivibrator?",
+    "opts": ["a trigger", "an input signal", "an external circuit", "nothing"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 182,
+    "chapter": "Chương 4",
+    "q": "A portion of the output that provides circuit stabilization is considered to be:",
+    "opts": [
+      "negative feedback",
+      "distortion",
+      "open-loop",
+      "positive feedback"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 183,
+    "chapter": "Chương 4",
+    "q": "How many leads does the TO-5 metal can package of an operational amplifier have?",
+    "opts": ["8, 10, or 12", "6, 8, or 10", "8 or 14", "8 or 16"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 184,
+    "chapter": "Chương 4",
+    "q": "If a noninverting amplifier has an RIN of 1000 ohms and an RFB of 2.5 kilohms, what is the RIN voltage when 1.42 mV is applied to the correct input?",
+    "opts": ["3.5 mV", "ground", "1.42 mV", "0.56 mV"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 185,
+    "chapter": "Chương 4",
+    "q": "Input impedance [Zin(I)] of an inverting amplifier is approximately equal to:",
+    "opts": ["Ri", "Rf + Ri", "∞", "Rf – Ri"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 186,
+    "chapter": "Chương 4",
+    "q": "The closed-loop voltage gain of an inverting amplifier equals:",
+    "opts": [
+      "the ratio of the input resistance to the feedback resistance",
+      "the open-loop voltage gain",
+      "the feedback resistance divided by the input resistance",
+      "the input resistance"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 187,
+    "chapter": "Chương 4",
+    "q": "All of the following are basic op-amp input modes of operation EXCEPT",
+    "opts": ["inverting mode", "common-mode", "double-ended", "single-ended"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 188,
+    "chapter": "Chương 4",
+    "q": "A circuit whose output is proportional to the difference between the input signals is considered to be which type of amplifier?",
+    "opts": ["common-mode", "darlington", "differential", "operational"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 189,
+    "chapter": "Chương 4",
+    "q": "With negative feedback, the returning signal",
+    "opts": [
+      "is proportional to the output current",
+      "is proportional to the differential voltage gain",
+      "opposes the input signal",
+      "aids the input signal"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 190,
+    "chapter": "Chương 4",
+    "q": "The voltage follower has a:",
+    "opts": [
+      "closed-loop voltage gain of unity",
+      "small open-loop voltage gain",
+      "closed-loop bandwidth of zero",
+      "large closed-loop output impedance"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 191,
+    "chapter": "Chương 4",
+    "q": "The ratio between differential gain and common-mode gain is called:",
+    "opts": [
+      "amplitude",
+      "differential-mode rejection",
+      "common-mode rejection",
+      "phase"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 192,
+    "chapter": "Chương 4",
+    "q": "If the gain of a closed-loop inverting amplifier is 3.9, with an input resistor value of 1.6 kilohms, what value of feedback resistor is necessary?",
+    "opts": ["6240 ohms", "2.4 kilohms", "410 ohms", "0.62 kilohms"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 193,
+    "chapter": "Chương 4",
+    "q": "In an open-loop op-amp circuit, whenever the inverting input (–) is negative relative to the noninverting input (+), the output will:",
+    "opts": [
+      "swing negative",
+      "close the loop",
+      "be balanced",
+      "swing positive"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 194,
+    "chapter": "Chương 4",
+    "q": "With a differential gain of 50,000 and a common-mode gain of 2, what is the common-mode rejection ratio?",
+    "opts": ["–87.9 dB", "–43.9 dB", "43.9 dB", "87.9 dB"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 195,
+    "chapter": "Chương 4",
+    "q": "If the input to a comparator is a sine wave, the output is a:",
+    "opts": ["ramp voltage", "sine wave", "rectangular wave", "sawtooth wave"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 196,
+    "chapter": "Chương 4",
+    "q": "What three subcircuits does a phase locked loop (PLL) consist of?",
+    "opts": [
+      "phase comparator, comparator, and VCO",
+      "phase comparator, bandpass filter, and VCO",
+      "phase comparator, bandpass filter, and demodulator",
+      "phase comparator, low-pass filter, and VCO"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 197,
+    "chapter": "Chương 4",
+    "q": "The major difference between ground and virtual ground is that virtual ground is only a:",
+    "opts": [
+      "voltage reference",
+      "current reference",
+      "power reference",
+      "difference reference"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 198,
+    "chapter": "Chương 4",
+    "q": "If an op-amp has one input grounded and the other input has a signal feed to it, then it is operating as what?",
+    "opts": [
+      "Common-mode",
+      "Single-ended",
+      "Double-ended",
+      "Noninverting mode"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 199,
+    "chapter": "Chương 4",
+    "q": "If the feedback/input resistor ratio of a feedback amplifier is 4.6 with 1.7 V applied to the noninverting input, what is the output voltage value?",
+    "opts": ["7.82 V", "saturation", "cutoff", "9.52 V"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 200,
+    "chapter": "Chương 4",
+    "q": "The Schmitt trigger is a two-state device that is used for:",
+    "opts": [
+      "pulse shaping",
+      "peak detection",
+      "input noise rejection",
+      "filtering"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 201,
+    "chapter": "Chương 4",
+    "q": "When a capacitor is used in place of a resistor in an op-amp network, its placement determines:",
+    "opts": [
+      "open- or closed-loop gain",
+      "integration or differentiation",
+      "saturation or cutoff",
+      "addition or subtraction"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 202,
+    "chapter": "Chương 4",
+    "q": "The common-mode voltage gain is",
+    "opts": [
+      "smaller than differential voltage gain",
+      "equal to voltage gain",
+      "greater than differential voltage gain",
+      "None of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 203,
+    "chapter": "Chương 4",
+    "q": "How many logic states does an S-R flip-flop have?",
+    "opts": ["2", "3", "4", "5"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 204,
+    "chapter": "Chương 4",
+    "q": "An output that is proportional to the addition of two or more inputs is from which type of amplifier?",
+    "opts": ["differentiator", "difference", "summing", "analog subtractor"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 205,
+    "chapter": "Chương 4",
+    "q": "In a PLL, to obtain lock, the signal frequency must:",
+    "opts": [
+      "come within the lock range",
+      "be less than the capture frequency",
+      "come within the capture range",
+      "be greater than the capture frequency"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 206,
+    "chapter": "Chương 4",
+    "q": "An ideal amplifier should have:",
+    "opts": [
+      "high input current",
+      "zero offset",
+      "high output impedance",
+      "moderate gain"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 207,
+    "chapter": "Chương 4",
+    "q": "A differential amplifier has a common-mode gain of 0.2 and a common-mode rejection ratio of 3250. What would the output voltage be if the single-ended input voltage was 7 mV rms?",
+    "opts": ["1.4 mV rms", "650 mV rms", "4.55 V rms", "0.455 V rms"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 208,
+    "chapter": "Chương 4",
+    "q": "The magnitude of closed-loop voltage gain (Acl) of an inverting amplifier equals:",
+    "opts": [
+      "the ratio of the input resistance to the feedback resistance",
+      "the open-loop voltage gain Aol",
+      "the feedback resistance divided by the input resistance",
+      "the input resistance"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 209,
+    "chapter": "Chương 4",
+    "q": "What is the difference between common-mode and differential-mode input signals?",
+    "opts": ["phase relationship", "voltage", "current", "apparent power"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 210,
+    "chapter": "Chương 4",
+    "q": "A circuit that uses an amplifier with passive filter elements is called a(n):",
+    "opts": [
+      "relaxation oscillator",
+      "signal generator",
+      "differential amplifier",
+      "active filter"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 211,
+    "chapter": "Chương 4",
+    "q": "The input offset current equals the",
+    "opts": [
+      "average of two base currents",
+      "collector current divided by the current gain",
+      "difference between two base-emitter voltages",
+      "difference between two base currents"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 212,
+    "chapter": "Chương 4",
+    "q": "What device is similar to an RTD but has a negative temperature coefficient?",
+    "opts": ["Strain gauge", "Thermistor", "Negative-type RTD", "Thermocouple"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 213,
+    "chapter": "Chương 4",
+    "q": "The resistive change of a strain gauge",
+    "opts": [
+      "is based on the weight placed upon it, but can be many thousands of ohms",
+      "is usually no more than 100Ω",
+      "is based on the gauge factor, but is typically less than an ohm",
+      "has a positive temperature coefficient"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 214,
+    "chapter": "Chương 4",
+    "q": "The silicon-controlled rectifier can be turned off",
+    "opts": [
+      "by a negative gate pulse",
+      "by forced commutation",
+      "with the off switch",
+      "when the breakover voltage is exceeded"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 215,
+    "chapter": "Chương 4",
+    "q": "The output voltage of a typical thermocouple is",
+    "opts": [
+      "less than 100 mV",
+      "greater than 1 V",
+      "Thermocouples vary resistance, not voltage.",
+      "None of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 216,
+    "chapter": "Chương 4",
+    "q": "The connections to a thermocouple",
+    "opts": [
+      "can produce an unwanted thermocouple effect, which must be compensated for",
+      "produce an extra desirable thermocouple effect",
+      "must be protected, since high voltages are present",
+      "produce an extra desirable thermocouple effect and must be protected, since high voltages are present"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 217,
+    "chapter": "Chương 4",
+    "q": "What is the zero-voltage switch used for?",
+    "opts": [
+      "To reduce radiation of high frequencies during turn-on of a high current to a load",
+      "To control low-voltage circuits",
+      "To provide power to a circuit when power is lost",
+      "For extremely low-voltage applications"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 218,
+    "chapter": "Chương 4",
+    "q": "Temperature sensing can be achieved by the use of",
+    "opts": ["thermocouples", "RTDs", "thermistors", "All of the above"],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 219,
+    "chapter": "Chương 4",
+    "q": "The purpose of compensation for a thermocouple is",
+    "opts": [
+      "to decrease temperature sensitivity",
+      "to increase voltage output",
+      "to cancel unwanted voltage output of a thermocouple",
+      "used for high-temperature circuits"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 220,
+    "chapter": "Chương 4",
+    "q": "The change in value of an analog signal during the conversion process produces what is called the",
+    "opts": [
+      "quantization error",
+      "resolution error",
+      "Nyquist error",
+      "sampling error"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 221,
+    "chapter": "Chương 4",
+    "q": "Which of the following performance specifications applies to a sample-and-hold circuit?",
+    "opts": [
+      "Aperture time",
+      "Aperture droop",
+      "Feedback",
+      "Acquisition jitter"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 222,
+    "chapter": "Chương 4",
+    "q": "RTDs are typically connected with other fixed resistors",
+    "opts": [
+      "in a pi configuration",
+      "in a bridge configuration",
+      "and variable resistors",
+      "and capacitors in a filter-type circuit"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 223,
+    "chapter": "Chương 4",
+    "q": "Holding current for an SCR is best described as",
+    "opts": [
+      "the minimum current required for turn-off",
+      "the current required before an SCR will turn on",
+      "the amount of current required to maintain conduction",
+      "the gate current required to maintain conduction"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 224,
+    "chapter": "Chương 4",
+    "q": "What is the moving part of a linear variable differential transformer?",
+    "opts": ["Primary", "Secondary", "Diaphragm", "Core"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 225,
+    "chapter": "Chương 4",
+    "q": "Which statement below best describes a Karnaugh map?",
+    "opts": [
+      "It is simply a rearranged truth table.",
+      "The Karnaugh map eliminates the need for using NAND and NOR gates.",
+      "Variable complements can be eliminated by using Karnaugh maps.",
+      "A Karnaugh map can be used to replace Boolean rules."
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 226,
+    "chapter": "Chương 4",
+    "q": "Which of the examples below expresses the commutative law of multiplication?",
+    "opts": [
+      "A + B = B + A",
+      "A • B = B + A",
+      "A • (B • C) = (A • B) • C",
+      "A • B = B • A"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 227,
+    "chapter": "Chương 4",
+    "q": "The Boolean expression Y = (AB)′ is logically equivalent to what single gate?",
+    "opts": ["NAND", "NOR", "AND", "OR"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 228,
+    "chapter": "Chương 4",
+    "q": "The observation that a bubbled input OR gate is interchangeable with a bubbled output AND gate is referred to as:",
+    "opts": [
+      "a Karnaugh map",
+      "DeMorgan's second theorem",
+      "the commutative law of addition",
+      "the associative law of multiplication"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 229,
+    "chapter": "Chương 4",
+    "q": "The systematic reduction of logic circuits is accomplished by:",
+    "opts": [
+      "symbolic reduction",
+      "TTL logic",
+      "using Boolean algebra",
+      "using a truth table"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 230,
+    "chapter": "Chương 4",
+    "q": "Logically, the output of a NOR gate would have the same Boolean expression as a(n):",
+    "opts": [
+      "NAND gate immediately followed by an INVERTER",
+      "OR gate immediately followed by an INVERTER",
+      "AND gate immediately followed by an INVERTER",
+      "NOR gate immediately followed by an INVERTER"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 231,
+    "chapter": "Chương 4",
+    "q": "Which of the examples below expresses the distributive law of Boolean algebra?",
+    "opts": [
+      "A • (B • C) = (A • B) + C",
+      "A + (B + C) = (A • B) + (A • C)",
+      "A • (B + C) = (A • B) + (A • C)",
+      "(A + B) + C = A + (B + C)"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 232,
+    "chapter": "Chương 4",
+    "q": "Which output expression might indicate a product-of-sums circuit construction?",
+    "opts": [
+      "Y = A′·B′ = (A + B)′",
+      "Y = A′·B′ = (A·B)′",
+      "Y = AB′ + CD′E",
+      "Y = (A′ + B′)·(A + B)"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 233,
+    "chapter": "Chương 4",
+    "q": "One of DeMorgan's theorems states that A′ + B′ = (A·B)′. Simply stated, this means that logically there is no difference between:",
+    "opts": [
+      "a NAND gate and an AND gate with a bubbled output",
+      "a NOR gate and an AND gate with a bubbled output",
+      "a NOR gate and a NAND gate with a bubbled output",
+      "a NAND gate and an OR gate with a bubbled output"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 234,
+    "chapter": "Chương 4",
+    "q": "The commutative law of addition and multiplication indicates that:",
+    "opts": [
+      "the way we OR or AND two variables is unimportant because the result is the same",
+      "we can group variables in an AND or in an OR any way we want",
+      "an expression can be expanded by multiplying term by term just the same as in ordinary algebra",
+      "the factoring of Boolean expressions requires the multiplication of product terms that contain like variables"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 235,
+    "chapter": "Chương 4",
+    "q": "Which of the following expressions is in the sum-of-products (SOP) form?",
+    "opts": [
+      "Y = (A + B)(C + D)",
+      "Y = AB(CD)",
+      "Y = AB + A′B",
+      "Y = (A′ + B′)·(A + B)"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 236,
+    "chapter": "Chương 4",
+    "q": "A series of gradually decreasing sine wave oscillations is called:",
+    "opts": ["ringing", "slew", "overshooting", "undershooting"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 237,
+    "chapter": "Chương 4",
+    "q": "The determination of a digital signal's frequency and waveshape is best accomplished with which test equipment?",
+    "opts": [
+      "an oscilloscope",
+      "a multimeter",
+      "a spectrum analyzer",
+      "a frequency generator"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 238,
+    "chapter": "Chương 4",
+    "q": "A logic probe is placed on the output of a gate and the display indicator is dim. A logic pulser is used on each of the input terminals, but the output indication does not change. What is wrong?",
+    "opts": [
+      "The dim indication on the logic probe indicates that the supply voltage is probably low.",
+      "The output of the gate appears to be open.",
+      "The LOW indication is the result of a bad ground connection on the logic probe.",
+      "The gate is a tri-state device."
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 239,
+    "chapter": "Chương 4",
+    "q": "A +5 V PCB power source that has been \"pulled down\" to a +3.4 V level may be due to:",
+    "opts": [
+      "a circuit open",
+      "a faulty regulator",
+      "the half-split method",
+      "a circuit short"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 240,
+    "chapter": "Chương 4",
+    "q": "Measurement of pulse width should be taken at a 50% mean of the:",
+    "opts": [
+      "overshoot and undershoot",
+      "rise and fall",
+      "damping and ringing",
+      "leading and trailing amplitude"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 241,
+    "chapter": "Chương 4",
+    "q": "Which test equipment best allows a comparison between input and output signals?",
+    "opts": [
+      "an oscilloscope",
+      "a logic probe",
+      "a spectrum analyzer",
+      "a multitrace oscilloscope"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 242,
+    "chapter": "Chương 4",
+    "q": "The duty cycle of a pulse is determined by which formula?",
+    "opts": [
+      "Duty Cycle =",
+      "Duty Cycle =",
+      "Duty Cycle = (PRF/Pw ) x10⁰%",
+      "Duty Cycle ="
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 243,
+    "chapter": "Chương 4",
+    "q": "What is the next step after discovering a faulty gate within an IC?",
+    "opts": [
+      "repair the gate",
+      "resolder the tracks",
+      "replace the IC involved",
+      "recheck the power source"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 244,
+    "chapter": "Chương 4",
+    "q": "The use of a multimeter with digital circuits allows the measurement of:",
+    "opts": ["pulse width", "voltage or resistance", "current", "pulse trains"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 245,
+    "chapter": "Chương 4",
+    "q": "The use of triggered sweep when using an oscilloscope provides more accuracy in which area?",
+    "opts": ["frequency", "amplitude", "graticule activity", "timing"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 246,
+    "chapter": "Chương 4",
+    "q": "The time needed for a pulse to increase from 10% to 90% of its amplitude defines:",
+    "opts": ["pulse width", "propagation delay", "rise time", "duty cycle"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 247,
+    "chapter": "Chương 4",
+    "q": "Which device would best aid in shorted track detection?",
+    "opts": ["multimeter", "current tracer", "logic pulser", "oscilloscope"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 248,
+    "chapter": "Chương 4",
+    "q": "The output will be a LOW for any case when one or more inputs are zero in a(n):",
+    "opts": ["OR gate", "NOT gate", "AND gate", "NAND gate"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 249,
+    "chapter": "Chương 4",
+    "q": "If a signal passing through a gate is inhibited by sending a low into one of the inputs, and the output is HIGH, the gate is a(n):",
+    "opts": ["AND", "NAND", "NOR", "OR"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 250,
+    "chapter": "Chương 4",
+    "q": "A single transistor can be used to build which of the following digital logic gates?",
+    "opts": ["AND gates", "OR gates", "NOT gates", "NAND gates"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 251,
+    "chapter": "Chương 4",
+    "q": "The logic gate that will have HIGH or \"1\" at its output when any one of its inputs is HIGH is a(n):",
+    "opts": ["OR gate", "AND gate", "NOR gate", "NOT gate"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 252,
+    "chapter": "Chương 4",
+    "q": "How many NAND circuits are contained in a 7400 NAND IC?",
+    "opts": ["1", "2", "4", "8"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 253,
+    "chapter": "Chương 4",
+    "q": "Exclusive-OR (XOR) logic gates can be constructed from what other logic gates?",
+    "opts": [
+      "OR gates only",
+      "AND gates and NOT gates",
+      "AND gates, OR gates, and NOT gates",
+      "OR gates and NOT gates"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 254,
+    "chapter": "Chương 4",
+    "q": "How many truth table entries are necessary for a four-input circuit?",
+    "opts": ["4", "8", "12", "16"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 255,
+    "chapter": "Chương 4",
+    "q": "A NAND gate has:",
+    "opts": [
+      "LOW inputs and a LOW output",
+      "HIGH inputs and a HIGH output",
+      "LOW inputs and a HIGH output",
+      "None of the these"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 256,
+    "chapter": "Chương 4",
+    "q": "The basic logic gate whose output is the complement of the input is the:",
+    "opts": ["OR gate", "AND gate", "INVERTER gate", "comparator"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 257,
+    "chapter": "Chương 4",
+    "q": "What input values will cause an AND logic gate to produce a HIGH output?",
+    "opts": [
+      "At least one input is HIGH.",
+      "At least one input is LOW.",
+      "All inputs are HIGH.",
+      "All inputs are LOW."
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 258,
+    "chapter": "Chương 4",
+    "q": "The resistivity of copper is:",
+    "opts": ["9.9Ω", "10.7Ω", "16.7Ω", "17.0Ω"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 259,
+    "chapter": "Chương 4",
+    "q": "How do fixed resistors usually fail?",
+    "opts": [
+      "slowly over time",
+      "by increasing their value",
+      "by becoming an open circuit",
+      "by increasing their value and becoming an open circuit"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 260,
+    "chapter": "Chương 4",
+    "q": "With Ohm's law, if voltage increases and resistance stays the same:",
+    "opts": [
+      "current remains the same",
+      "power decreases",
+      "current increases",
+      "resistance decreases"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 261,
+    "chapter": "Chương 4",
+    "q": "Which formula shows a direct proportionality between power and voltage?",
+    "opts": ["V = IR", "P = VI", "P = IR", "I = V/R"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 262,
+    "chapter": "Chương 4",
+    "q": "With 1 mA of current, what wattage rating should a 470 ohm resistor have?",
+    "opts": ["1/4 watt", "1/2 watt", "1 watt", "2 watts"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 263,
+    "chapter": "Chương 4",
+    "q": "How is a 3.9 kΩ resistor color-coded?",
+    "opts": [
+      "red, white, red, gold",
+      "red, green, orange, silver",
+      "orange, white, red, gold",
+      "orange, green, orange, silver"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 264,
+    "chapter": "Chương 4",
+    "q": "What resistor type is found in SIPs and DIPs?",
+    "opts": ["metal film", "wirewound", "metal oxide", "thick film"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 265,
+    "chapter": "Chương 4",
+    "q": "Ohm's law is not:",
+    "opts": ["V = IR", "I = V/R", "R = IV", "R = V/I"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 266,
+    "chapter": "Chương 4",
+    "q": "What are the two major categories for resistors?",
+    "opts": [
+      "low and high ohmic value",
+      "commercial and industrial",
+      "low and high power value",
+      "fixed and variable"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 267,
+    "chapter": "Chương 4",
+    "q": "How many connections does a potentiometer have?",
+    "opts": ["1", "2", "3", "4"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 268,
+    "chapter": "Chương 4",
+    "q": "The six basic forms of energy are:",
+    "opts": [
+      "light, sun, magnetic, chemical, electrical, and mechanical",
+      "electrical, mechanical, light, heat, magnetic, and chemical",
+      "electrical, mechanical, sun, heat, chemical, and light",
+      "potential, sun, light, chemical, electrical, and mechanical"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 269,
+    "chapter": "Chương 4",
+    "q": "How much energy is stored if 6.24 x10¹⁸ electrons are stored in 4 volts?",
+    "opts": [
+      "4 joules",
+      "1.56 x10¹⁸ electrons",
+      "1.56 coulombs",
+      "2.496 x10¹⁹ electrons"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 270,
+    "chapter": "Chương 4",
+    "q": "With Ohm's law:",
+    "opts": [
+      "current is inversely proportional to resistance",
+      "resistance is directly proportional to voltage",
+      "voltage is indirectly proportional to power",
+      "current is directly proportional to resistance"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 271,
+    "chapter": "Chương 5",
+    "q": "Power is defined as:",
+    "opts": [
+      "the rate at which energy is used",
+      "watts",
+      "energy",
+      "the rate at which energy is generated"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 272,
+    "chapter": "Chương 5",
+    "q": "What is the most commonly used conductor in electronics?",
+    "opts": ["aluminum", "copper", "gold", "silver"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 273,
+    "chapter": "Chương 5",
+    "q": "With Ohm's law, no change in resistance means that current and voltage will be:",
+    "opts": [
+      "directly proportional",
+      "unable to produce energy",
+      "the same",
+      "inversely proportional"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 274,
+    "chapter": "Chương 5",
+    "q": "A potentiometer has how many leads?",
+    "opts": ["1", "2", "3", "4"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 275,
+    "chapter": "Chương 5",
+    "q": "What is the ratio of 13 to 47 expressed in percent?",
+    "opts": ["2.76%", "27.7%", "3.60%", "36.1%"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 276,
+    "chapter": "Chương 5",
+    "q": "What happens to current and resistance if the voltage doubles?",
+    "opts": [
+      "Current doubles and resistance doubles.",
+      "Current doubles and resistance is halved.",
+      "Current remains the same and resistance doubles.",
+      "Current doubles and resistance remains the same."
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 277,
+    "chapter": "Chương 5",
+    "q": "One problem with mechanically variable resistors is noticeable in audio circuits as:",
+    "opts": [
+      "scratchy noise",
+      "lack of bass response",
+      "variable volume",
+      "too much treble response"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 278,
+    "chapter": "Chương 5",
+    "q": "A color code of orange, orange, orange is for what ohmic value?",
+    "opts": ["22 kilohms", "3300 ohms", "44000 ohms", "33 kilohms"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 279,
+    "chapter": "Chương 5",
+    "q": "A conductor's cross-sectional area in circular mils for 1/2 inch is:",
+    "opts": [
+      "500 cmils",
+      "100,000 cmils",
+      "1,000,000 cmils",
+      "500,000,000 cmils"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 280,
+    "chapter": "Chương 5",
+    "q": "If a variable resistor's resistance varies in a nonuniform manner as the shaft is moved, it is considered to be:",
+    "opts": ["linear", "defective", "not wirewound", "tapered"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 281,
+    "chapter": "Chương 5",
+    "q": "Power is measured in units of:",
+    "opts": [
+      "joules x charge",
+      "joules/work",
+      "joules x voltage",
+      "joules/time"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 282,
+    "chapter": "Chương 5",
+    "q": "How many basic types of resistors exist?",
+    "opts": ["1", "2", "3", "4"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 283,
+    "chapter": "Chương 5",
+    "q": "With a complex circuit, a supply source senses:",
+    "opts": [
+      "open circuit components",
+      "when voltages need to be increased",
+      "only a single resistive connection",
+      "when complex currents are needed"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 284,
+    "chapter": "Chương 5",
+    "q": "How many ohms of resistance allows a current of 720 µA to flow when 3.6 kV is applied?",
+    "opts": ["200 nΩ", "5 kΩ", "200 kΩ", "5 MΩ"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 285,
+    "chapter": "Chương 5",
+    "q": "Which is the most important step utilized when measuring resistors?",
+    "opts": [
+      "use the highest possible scale",
+      "keep test leads short",
+      "zero the meter before using",
+      "remove power from the circuit"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 286,
+    "chapter": "Chương 5",
+    "q": "Components designed to oppose the flow of current are called:",
+    "opts": ["insulators", "conductors", "resistors", "heat exchangers"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 287,
+    "chapter": "Chương 5",
+    "q": "How many amps are used by a 100 watt, 120 volt light bulb?",
+    "opts": ["1.2 A", "12000 A", "830 mA", "12 A"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 288,
+    "chapter": "Chương 5",
+    "q": "The source is 24 volts and the load resistance is 100Ω. What is the load current?",
+    "opts": ["2.4 A", "240 mA", "24 mA", "2.4 mA"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 289,
+    "chapter": "Chương 5",
+    "q": "Resistors are identified as to wattage by:",
+    "opts": [
+      "size",
+      "color code",
+      "types of materials",
+      "internal construction"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 290,
+    "chapter": "Chương 5",
+    "q": "What type of resistors have a tolerance rating of 5% or greater?",
+    "opts": ["precision", "SIP", "general-purpose", "wirewound"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 291,
+    "chapter": "Chương 5",
+    "q": "Resistor tolerance is either printed on the component, or is provided by:",
+    "opts": ["keyed containers", "size", "color code", "ohmmeter reading"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 292,
+    "chapter": "Chương 5",
+    "q": "How many connections does a rheostat have?",
+    "opts": ["1", "2", "3", "4"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 293,
+    "chapter": "Chương 5",
+    "q": "What are the parts of a rheostat?",
+    "opts": [
+      "wiper and resistor track",
+      "solenoid and armature",
+      "contact and wire wound",
+      "center tape and wiper"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 294,
+    "chapter": "Chương 5",
+    "q": "The load resistance increases. How will the load current change?",
+    "opts": ["vary", "remain constant", "increase", "decrease"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 295,
+    "chapter": "Chương 5",
+    "q": "What is the power dissipated by a 1.2 kΩ resistor with 12 volts across it?",
+    "opts": ["12 W", "1.2 W", "0.12 W", "12 mW"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 296,
+    "chapter": "Chương 5",
+    "q": "How many joules of energy will a 10 W lamp dissipate in one minute?",
+    "opts": ["10 joules", "60 joules", "600 joules", "3600 joules"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 297,
+    "chapter": "Chương 5",
+    "q": "Which type of test equipment is used to measure resistors?",
+    "opts": ["ohmmeter", "ammeter", "voltmeter", "watt meter"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 298,
+    "chapter": "Chương 5",
+    "q": "Resistance is:",
+    "opts": [
+      "the opposition to current flow accompanied by the dissipation of heat",
+      "symbolized by R, measured in ohms, and directly proportional to conductance",
+      "directly proportional to current and voltage",
+      "represented by the flow of fluid in the fluid circuit"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 299,
+    "chapter": "Chương 5",
+    "q": "Electrical equipment is protected against excessive current by a(n):",
+    "opts": [
+      "fusible wire link",
+      "insulated glass container",
+      "metal ended coil",
+      "circuit opener"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 300,
+    "chapter": "Chương 5",
+    "q": "If resistance decreases, then current will:",
+    "opts": ["decrease", "increase", "remain the same", "double"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 301,
+    "chapter": "Chương 5",
+    "q": "A wire with a smaller cross-sectional area will produce:",
+    "opts": ["less heat", "more conductance", "less resistance", "more heat"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 302,
+    "chapter": "Chương 5",
+    "q": "A 22-gauge wire will have a diameter in mils of:",
+    "opts": ["10.03", "22.35", "45.26", "71.96"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 303,
+    "chapter": "Chương 5",
+    "q": "The word work means that:",
+    "opts": [
+      "energy has been transferred",
+      "it is inversely related to energy",
+      "no energy has been transferred",
+      "work and energy are not related"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 304,
+    "chapter": "Chương 5",
+    "q": "A good fuse will have:",
+    "opts": [
+      "zero ohms resistance",
+      "a medium resistance",
+      "a high resistance",
+      "an infinite resistance"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 305,
+    "chapter": "Chương 5",
+    "q": "What property does an incandescent lamp possess?",
+    "opts": [
+      "cold resistance",
+      "hot resistance",
+      "ballast resistance",
+      "both cold and hot resistance"
+    ],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 306,
+    "chapter": "Chương 5",
+    "q": "One advantage of a carbon film resistor over a carbon composition resistor is:",
+    "opts": [
+      "less circuit noise",
+      "smaller size",
+      "higher wattage",
+      "poor tolerance"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 307,
+    "chapter": "Chương 5",
+    "q": "If a metallic conductor has a positive temperature coefficient of resistance, then:",
+    "opts": [
+      "as temperature increases, resistance decreases",
+      "as current increases, resistance decreases",
+      "as voltage increases, current increases",
+      "as temperature increases, resistance increases"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 308,
+    "chapter": "Chương 5",
+    "q": "What value of a ±5% 1.3 kΩ resistor as measured by a digital voltmeter would be considered within tolerance?",
+    "opts": ["1234 Ω", "1235 Ω", "1366 Ω", "1367 Ω"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 309,
+    "chapter": "Chương 5",
+    "q": "If a calculator display was \"0.00263,\" what would this answer be in percent?",
+    "opts": ["0.026%", "0.26%", "2.63%", "26.3%"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 310,
+    "chapter": "Chương 5",
+    "q": "A 33 kΩ resistor with a 20% tolerance checks out as ok with which of the following ohmmeter readings?",
+    "opts": ["26400 ohms", "24183 ohms", "6600 ohms", "39970 ohms"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 311,
+    "chapter": "Chương 5",
+    "q": "For P = V²/R, a decrease in resistance should produce:",
+    "opts": [
+      "a decrease in power",
+      "an increase in ohms",
+      "an increase in power",
+      "a decrease in current"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 312,
+    "chapter": "Chương 5",
+    "q": "After a lamp is turned on, its filament resistance will change to become:",
+    "opts": ["less resistive", "cooler", "brighter", "more resistive"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 313,
+    "chapter": "Chương 5",
+    "q": "Wirewound resistors are usually used in circuits that have:",
+    "opts": [
+      "high current",
+      "negative temperature coefficients",
+      "low power",
+      "high voltage"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 314,
+    "chapter": "Chương 5",
+    "q": "How is power dissipated in a resistor?",
+    "opts": ["by resistance", "by voltage", "by current", "by heat"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 315,
+    "chapter": "Chương 5",
+    "q": "Resistance in a circuit is:",
+    "opts": [
+      "opposition to current",
+      "opposition to voltage",
+      "the same as current",
+      "the same as voltage"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 316,
+    "chapter": "Chương 5",
+    "q": "The unit designator for resistance value is the:",
+    "opts": ["ampere", "ohm", "volt", "watt"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 317,
+    "chapter": "Chương 5",
+    "q": "One ampere of current flowing through one ohm of resistance is equal to:",
+    "opts": ["1 horsepower", "1 Btu", "1 watt", "1 joule"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 318,
+    "chapter": "Chương 5",
+    "q": "Good insulators:",
+    "opts": [
+      "have few electrons in their outer shells",
+      "have a large dielectric strength",
+      "have a small breakdown voltage",
+      "have many electrons in the nucleus"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 319,
+    "chapter": "Chương 5",
+    "q": "The inverter is ……………",
+    "opts": ["NOT gate", "OR gate", "AND gate", "None of the above"],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 320,
+    "chapter": "Chương 5",
+    "q": "The only function of NOT gate is to ……………..",
+    "opts": [
+      "Stop signal",
+      "Invert input signal",
+      "Act as a universal gate",
+      "None of the above"
+    ],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 321,
+    "chapter": "Chương 5",
+    "q": "An electromagnetic wave consists of ……………………",
+    "opts": [
+      "non-magnetic field only",
+      "an electric field only",
+      "both electric and magnetic fields",
+      "a magnetic field only"
+    ],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 322,
+    "chapter": "Chương 5",
+    "q": "Different grouping of the electromagnetic spectrum.",
+    "opts": ["bandwidth", "channel", "group", "band"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 323,
+    "chapter": "Chương 5",
+    "q": "What is the relation in degrees of electric and magnetic fields in an electromagnetic wave?",
+    "opts": ["90 degrees", "180 degrees", "45 degrees", "270 degrees"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 324,
+    "chapter": "Chương 5",
+    "q": "Frequency in the UHF range propagate by means of",
+    "opts": ["ground waves", "sky waves", "surface waves", "space waves"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 325,
+    "chapter": "Chương 5",
+    "q": "In a vacuum, the speed of an electromagnetic wave",
+    "opts": [
+      "depends on its constant",
+      "depends on its wavelength",
+      "is a universal constant",
+      "depends on its electricand magnetic fields"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 326,
+    "chapter": "Chương 5",
+    "q": "Consider the following statements 1. The amplitude of an FM wave is constant 2. FM is more immune to noise than AM 3. FM broadcasts operate in upper VHF and UHF frequency ranges 4. FM transmitting and receiving equipments are simpler as compared to AM transmitting and receiving equipments Which of the above are correct?",
+    "opts": ["1,2,3,4", "1,2,3", "2,3,4", "1,3,4"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 327,
+    "chapter": "Chương 5",
+    "q": "Expression ++i is equivalent to",
+    "opts": ["i = i + 2", "i = i + 1", "i = i - 1", "i = i + i + i"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 328,
+    "chapter": "Chương 5",
+    "q": "What does RF stand for?",
+    "opts": [
+      "Receiver Frequency",
+      "Radiation Frequency",
+      "Radio Fluctuation",
+      "Radio Frequency"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 329,
+    "chapter": "Chương 5",
+    "q": "The invention of transistor in ……… meant that much smaller, low-powered devices could be developed.",
+    "opts": ["1938", "1947", "1958", "1962"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 330,
+    "chapter": "Chương 5",
+    "q": "The next symbol belongs to ………..",
+    "opts": ["A diode", "A LED", "A resistor", "An amplifier"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 331,
+    "chapter": "Chương 5",
+    "q": "The following diagram is of ……………..",
+    "opts": [
+      "An audio receiver",
+      "An audio transmitter",
+      "An audio modulator",
+      "An audio amplifier"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 332,
+    "chapter": "Chương 5",
+    "q": "Small resistors are coded with …………. to indicate the value.",
+    "opts": ["Numbers", "Letters", "Shapes", "Colors"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 333,
+    "chapter": "Chương 5",
+    "q": "The function of the following component is:",
+    "opts": [
+      "breaks a circuit",
+      "add resistance to a circuit",
+      "step AC voltages up or down",
+      "measures voltages"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 334,
+    "chapter": "Chương 5",
+    "q": "The function of the following component is:",
+    "opts": [
+      "breaks a circuit",
+      "add resistance to a circuit",
+      "step AC voltages up or down",
+      "measures voltages"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 335,
+    "chapter": "Chương 5",
+    "q": "What does RAM stand for?",
+    "opts": [
+      "Read only memory",
+      "Random only memory",
+      "Random access memory",
+      "Readable memory"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 336,
+    "chapter": "Chương 5",
+    "q": "The function of the data bus in a computer is:",
+    "opts": [
+      "controlling data going in and out of the computer",
+      "temporary storage",
+      "transfering data between all the units",
+      "providing permanent storage"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 337,
+    "chapter": "Chương 5",
+    "q": "Which one is not a form of telecommunications:",
+    "opts": ["Radio", "Data communication", "Postcard", "Radar"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 338,
+    "chapter": "Chương 5",
+    "q": "Sammuel Morse is famous for his invention for telecommunications, which is that?",
+    "opts": ["Telegraph", "Telephone", "Television", "Satelite communication"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 339,
+    "chapter": "Chương 5",
+    "q": "What is the unit of frequency?",
+    "opts": ["Hertz", "Second", "Henry", "Byte"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 340,
+    "chapter": "Chương 5",
+    "q": "Alexander Graham Bell ………… the telephone in 1878.",
+    "opts": ["invented", "invents", "have invented", "had invented"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 341,
+    "chapter": "Chương 5",
+    "q": "………. cables replaced the old copper lines.",
+    "opts": ["Fiber optic", "Wireless", "Power", "Coxial"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 342,
+    "chapter": "Chương 5",
+    "q": "Choose the best sentence after combining two simple sentences: Electromagnetic waves is the way for the free-space transmission without wires. Electromagnetic waves is the basis for all radio and TV broadcasting.",
+    "opts": [
+      "Electromagnetic waves which is the way for free-space transmission without wires is the basis for all radio and TV broadcasting.",
+      "Electromagnetic waves is the way for free-space transmission without wires which is the basis for all radio and TV broadcasting.",
+      "Electromagnetic waves is the way for free-space transmission without wires who is the basis for all radio and TV broadcasting",
+      "Electromagnetic waves who is the way for free-space transmission without wires is the basis for all radio and TV broadcasting"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 343,
+    "chapter": "Chương 5",
+    "q": "Ampere is the unit of …………",
+    "opts": ["Voltage", "Power", "Light", "Current"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 344,
+    "chapter": "Chương 5",
+    "q": "What is the advantages of optical fibers?",
+    "opts": ["High speed", "Low loss", "Light", "All above"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 345,
+    "chapter": "Chương 5",
+    "q": "Which is not made from metal?",
+    "opts": [
+      "Coxial cable",
+      "Twisted pair cable",
+      "Parallel wire",
+      "Optical fiber"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 346,
+    "chapter": "Chương 5",
+    "q": "Which type of transmission is carried by wires?",
+    "opts": ["Telephone", "Radio", "Satelite communication", "Television"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 347,
+    "chapter": "Chương 5",
+    "q": "Which type of diagram is shown in the following figure?",
+    "opts": [
+      "Block diagram",
+      "Circuit diagram",
+      "Working diagram",
+      "Flow diagram"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 348,
+    "chapter": "Chương 5",
+    "q": "The following diagram belongs to a…………………",
+    "opts": ["Radio", "Telephone", "Television", "Messenger"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 349,
+    "chapter": "Chương 5",
+    "q": "What does AM stand for?",
+    "opts": [
+      "Audio modulation",
+      "Alternating modulation",
+      "Amplitude modulation",
+      "Auto modulation"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 350,
+    "chapter": "Chương 5",
+    "q": "What does FM stand for?",
+    "opts": [
+      "File modulation",
+      "Amplitude modulation",
+      "Frequency modulation",
+      "Phase modulation"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 351,
+    "chapter": "Chương 5",
+    "q": "Which is the best answer when combining two following statements: Carbon resistors are made of compressed graphite. The graphite is formed into small tubes",
+    "opts": [
+      "Carbon resistors are made of compressed graphite in small tubes",
+      "Carbon resistors which are made of compressed graphite is formed into small tubes",
+      "Carbon resistors are made of compressed graphite which is formed into small tubes",
+      "Which carbon resistors are made of compressed graphite is formed into small tubes"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 352,
+    "chapter": "Chương 5",
+    "q": "Make the list in the right order to describe how the TV follows the intructions from a remote control 1.Your instructions are carried out 2.It feeds them into a decoding chip 3.They are interpreted and verified 4.A photodiode picks up rays from the remote control",
+    "opts": ["1-2-3-4", "4-3-2-1", "4-2-3-1", "1-4-2-3"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 353,
+    "chapter": "Chương 5",
+    "q": "Which is the best answer when combining two following statements: Each resistor is marked with colours. These colours indicate the resistor’s value",
+    "opts": [
+      "Each resistor is marked with colours to indicate the resistor’s value",
+      "Each resistor is marked with colours to indicates the resistor’s value",
+      "Each resistor is marked with colours which to indicate the resistor’s value",
+      "Each resistor is marked with colours indicate the resistor’s value"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 354,
+    "chapter": "Chương 5",
+    "q": "Which is the best answer when combining two following statements: The sensor detects a movement. The sensor triggers an audible warning",
+    "opts": [
+      "On detecting a movement, the sensor triggers an audible warning",
+      "On the sensor detects a movement, triggers an audible warning",
+      "When doing detect a movement, the sensor triggers an audible warning",
+      "The sensor detects a movement on triggering an audible warning"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 355,
+    "chapter": "Chương 5",
+    "q": "Which is the best answer when combining two following statements: The remote control button is pressed The television set changes",
+    "opts": [
+      "When pressing a button, the television set changes",
+      "When the remote control button is pressed, the television set changes",
+      "When the television set changes, the remote control button is pressed",
+      "The remote control button is pressed when the television set changes"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 356,
+    "chapter": "Chương 5",
+    "q": "The process of converting digital signals into analog form so that data may be sent over twisted pair telephone lines is referred to as:",
+    "opts": ["modulation", "digitization", "demodulation", "amplification"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 357,
+    "chapter": "Chương 5",
+    "q": "A communications medium where data are transformed into pulses of light would be:",
+    "opts": [
+      "twisted-pair cable",
+      "optical fiber",
+      "coaxial cable",
+      "satellite"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 358,
+    "chapter": "Chương 5",
+    "q": "The greater the bandwidth, the greater the…",
+    "opts": [
+      "signal change",
+      "channel's transmission capacity",
+      "geographic scope",
+      "analog speed"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 359,
+    "chapter": "Chương 5",
+    "q": "A network that covers a large geographic area is most commonly referred to as a ………..",
+    "opts": [
+      "local area network.",
+      "wide area network",
+      "intranet",
+      "Internetwork"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 360,
+    "chapter": "Chương 5",
+    "q": "Coaxial cable consists of _______ concentric copper conductors.",
+    "opts": ["1", "2", "3", "4"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 361,
+    "chapter": "Chương 6",
+    "q": "RAM and ROM are types of ………..",
+    "opts": ["disk", "memory", "microprocessor", "chip"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 362,
+    "chapter": "Chương 6",
+    "q": "ROM provides some ……………. storage.",
+    "opts": ["temporary", "permanent", "hard", "soft"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 363,
+    "chapter": "Chương 6",
+    "q": "RAM provides some ……………. storage.",
+    "opts": ["temporary", "permanent", "hard", "soft"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 364,
+    "chapter": "Chương 6",
+    "q": "It’s used to change AC voltages from small to large or from large to small. What is it?",
+    "opts": ["transformer", "transistor", "diode", "power supply"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 365,
+    "chapter": "Chương 6",
+    "q": "Choose the best answer to rewrite the following sentence “Miliamp-meter is used to measure very small current”",
+    "opts": [
+      "Miliamp-meter is used for measuring very small current",
+      "Miliamp-meter is used to measuring very small current",
+      "Miliamp-meter is measure very small current",
+      "Miliamp-meter used to measure very small current"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 366,
+    "chapter": "Chương 6",
+    "q": "Choose the best answer to rewrite the following sentence “A metal detector is used for finding buried metal”",
+    "opts": [
+      "A metal detector is finding buried metal",
+      "A metal detector is used to finding buried metal",
+      "A metal detector used for finding buried metal",
+      "A metal detector is used to find buried metal"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 367,
+    "chapter": "Chương 6",
+    "q": "Choose the best answer to fill in the gap “Engineers ……….. optical fiber cables in 1980s”",
+    "opts": ["develope", "developing", "have developed", "developed"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 368,
+    "chapter": "Chương 6",
+    "q": "Choose the best answer to fill in the gap “Optical fiber cables ………….the telephone system immensely”",
+    "opts": ["improved", "improving", "improve", "have developed"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 369,
+    "chapter": "Chương 6",
+    "q": "Choose the best answer to fill in the gap “Alexander Graham Bell ……………..the telephone in 1878”",
+    "opts": ["invent", "inventing", "has invented", "invented"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 370,
+    "chapter": "Chương 6",
+    "q": "Choose the best answer to fill in the gap “Many changes ……….. in mobile phone design in recent years”",
+    "opts": ["take place", "took place", "has take place", "has taken place"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 371,
+    "chapter": "Chương 6",
+    "q": "Name the following component",
+    "opts": ["resistor", "transistor", "diode", "triac"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 372,
+    "chapter": "Chương 6",
+    "q": "Name the following component",
+    "opts": ["resistor", "diode", "transistor", "triac"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 373,
+    "chapter": "Chương 6",
+    "q": "Name the following component",
+    "opts": ["LED", "photodiode", "photo-resistor", "resistor"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 374,
+    "chapter": "Chương 6",
+    "q": "Sine wave is a …………..",
+    "opts": [
+      "Periodic signal",
+      "Aperiodic signal",
+      "Deterministic signal",
+      "None of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 375,
+    "chapter": "Chương 6",
+    "q": "The spectrum of the sampled signal may be obtained without overlapping only if",
+    "opts": ["fs ≥ 2fm", "fs < 2fm", "fs > fm", "fs < fm"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 376,
+    "chapter": "Chương 6",
+    "q": "Calculate the minimum sampling rate to avoid aliasing when a continuous time signal is given by x(t) = 5 cos 400πt",
+    "opts": ["100 Hz", "200 Hz", "400 Hz", "250 Hz"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 377,
+    "chapter": "Chương 6",
+    "q": "A low pass filter is",
+    "opts": [
+      "Passes the frequencies lower than the specified cut off frequency",
+      "Rejects higher frequencies",
+      "Is used to recover signal from sampled signal",
+      "All of the above"
+    ],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 378,
+    "chapter": "Chương 6",
+    "q": "Which mathematical notation specifies the condition of periodicity for a continuous time signal?",
+    "opts": [
+      "x(t) = x(t + T₀)",
+      "x(n) = x(n+ N)",
+      "x(t) = e-αt",
+      "None of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 379,
+    "chapter": "Chương 6",
+    "q": "Which among the following is/are the feature/s characteristic/s of an integrated op-amp?",
+    "opts": [
+      "Small size",
+      "High reliability",
+      "Low cost & less power consumption",
+      "All of the above"
+    ],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 380,
+    "chapter": "Chương 6",
+    "q": "The binary number 10101 is equivalent to decimal number …………..",
+    "opts": ["19", "12", "27", "21"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 381,
+    "chapter": "Chương 6",
+    "q": "The universal gate is ………………",
+    "opts": ["NAND gate", "OR gate", "AND gate", "None of the above"],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 382,
+    "chapter": "Chương 6",
+    "q": "The inputs of a NAND gate are connected together. The resulting circuit is ………….",
+    "opts": ["OR gate", "AND gate", "NOT gate", "None of the above"],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 383,
+    "chapter": "Chương 6",
+    "q": "A transistor has …………………",
+    "opts": [
+      "one pn junction",
+      "two pn junctions",
+      "three pn junctions",
+      "four pn junctions"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 384,
+    "chapter": "Chương 6",
+    "q": "The emitter of a transistor is ………………… doped",
+    "opts": ["lightly", "heavily", "moderately", "none of the above"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 385,
+    "chapter": "Chương 6",
+    "q": "In a transistor ………………..",
+    "opts": ["IC = IE + IB", "IB = IC + IE", "IE = IC – IB", "IE = IC + IB"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 386,
+    "chapter": "Chương 6",
+    "q": "The value of α of a transistor is ……….",
+    "opts": ["more than 1", "less than 1", "1", "none of the above"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 387,
+    "chapter": "Chương 6",
+    "q": "The most commonly used transistor arrangement is …………… arrangement",
+    "opts": [
+      "common emitter",
+      "common base",
+      "common collector",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 388,
+    "chapter": "Chương 6",
+    "q": "BC 147 transistor indicates that it is made of …………..",
+    "opts": ["germanium", "silicon", "carbon", "none of the above"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 389,
+    "chapter": "Chương 6",
+    "q": "A heat sink is generally used with a transistor to …………",
+    "opts": [
+      "increase the forward current",
+      "decrease the forward current",
+      "compensate for excessive doping",
+      "prevent excessive temperature rise"
+    ],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 390,
+    "chapter": "Chương 6",
+    "q": "The most commonly used semiconductor in the manufacture of a transistor is ………….",
+    "opts": ["germanium", "silicon", "carbon", "none of the above"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 391,
+    "chapter": "Chương 6",
+    "q": "A normal diode has ………",
+    "opts": [
+      "one pn junction",
+      "two pn junctions",
+      "three pn junctions",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 392,
+    "chapter": "Chương 6",
+    "q": "The forward voltage drop across a silicon diode is about …………………",
+    "opts": ["2.5 V", "3 V", "10 V", "0.7 V"],
+    "a": 3,
+    "fixed": false
+  },
+  {
+    "id": 393,
+    "chapter": "Chương 6",
+    "q": "A normal diode is used as ……………",
+    "opts": [
+      "an amplifier",
+      "a rectifier",
+      "an oscillator",
+      "a voltage regulator"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 394,
+    "chapter": "Chương 6",
+    "q": "An ideal diode is one which behaves as a perfect ……….. when forward biased.",
+    "opts": [
+      "conductor",
+      "insulator",
+      "resistance material",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 395,
+    "chapter": "Chương 6",
+    "q": "The leakage current in a diode is due to …………….",
+    "opts": [
+      "minority carriers",
+      "majority carriers",
+      "junction capacitance",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 396,
+    "chapter": "Chương 6",
+    "q": "A zener diode has ………..",
+    "opts": [
+      "one pn junction",
+      "two pn junctions",
+      "three pn junctions",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 397,
+    "chapter": "Chương 6",
+    "q": "A zener diode is used as …………….",
+    "opts": [
+      "an amplifier",
+      "a voltage regulator",
+      "a rectifier",
+      "a multivibrator"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 398,
+    "chapter": "Chương 6",
+    "q": "A zener diode is always ………… connected.",
+    "opts": [
+      "reverse",
+      "forward",
+      "either reverse or forward",
+      "none of the above"
+    ],
+    "a": 0,
+    "fixed": true
+  },
+  {
+    "id": 399,
+    "chapter": "Chương 6",
+    "q": "A zener diode utilizes ……….. characteristics for its operation.",
+    "opts": [
+      "forward",
+      "reverse",
+      "both forward and reverse",
+      "none of the above"
+    ],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 400,
+    "chapter": "Chương 6",
+    "q": "Mains a.c. power is converrted into d.c. power for ……………..",
+    "opts": [
+      "lighting purposes",
+      "heaters",
+      "using in electronic equipment",
+      "none of the above"
+    ],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 401,
+    "chapter": "Chương 6",
+    "q": "The most widely used rectifier is ……………….",
+    "opts": [
+      "half-wave rectifier",
+      "centre-tap full-wave rectifier",
+      "bridge full-wave rectifier",
+      "none of the above"
+    ],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 402,
+    "chapter": "Chương 6",
+    "q": "Recharging a battery is done by ……………….",
+    "opts": ["a transformer", "a rectifier", "a charger", "an amplifier"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 403,
+    "chapter": "Chương 6",
+    "q": "What does EMF stand for?",
+    "opts": [
+      "Electric Function",
+      "Electric Force",
+      "Electromotive Force",
+      "Electromagnetic Force"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 404,
+    "chapter": "Chương 6",
+    "q": "The first stage ……………….of a transformer which steps down the voltage of the AC mains.",
+    "opts": ["composes", "comprises", "consists", "converts"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 405,
+    "chapter": "Chương 6",
+    "q": "The word “which” in the following sentence replaces for which noun: “The second stage is a bridge rectifier which converts the AC voltages to a DC voltage”",
+    "opts": ["second stage", "bridge", "bridge rectifier", "voltage"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 406,
+    "chapter": "Chương 6",
+    "q": "What is the noun made from the verb “transmit”",
+    "opts": ["transmitter", "transmittor", "transceiver", "transition"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 407,
+    "chapter": "Chương 6",
+    "q": "What is the noun made from the verb “process”",
+    "opts": ["processor", "processer", "professor", "processes"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 408,
+    "chapter": "Chương 6",
+    "q": "What is the noun made from the verb “detect”",
+    "opts": ["detector", "detecter", "detectition", "detecion"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 409,
+    "chapter": "Chương 6",
+    "q": "What is the difference between a primary cell and a secondary cell?",
+    "opts": [
+      "A primary cell can be used once",
+      "A primary cell can be charged",
+      "A secondary cell can be used once",
+      "A secondary cell can not be charged"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 410,
+    "chapter": "Chương 6",
+    "q": "What is the function of a stabilizing circuit?",
+    "opts": [
+      "preventing the output from changing when the load varies",
+      "stepping down the AC voltages",
+      "protecting the transformer",
+      "keeping the diode from overheating"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 411,
+    "chapter": "Chương 6",
+    "q": "Which type of diagram is shown in the following figure?",
+    "opts": [
+      "Block diagram",
+      "Circuit diagram",
+      "Working diagram",
+      "Flow diagram"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 412,
+    "chapter": "Chương 6",
+    "q": "What are the radio waves?",
+    "opts": [
+      "surface waves, sky waves, space waves",
+      "surface waves, ground waves, sky waves",
+      "electromagnetic waves, radio waves, audio waves",
+      "ground waves, audio waves, radio waves"
+    ],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 413,
+    "chapter": "Chương 6",
+    "q": "Which type of wave travels along the ground?",
+    "opts": ["surface wave", "sky wave", "space wave", "all the above"],
+    "a": 0,
+    "fixed": false
+  },
+  {
+    "id": 414,
+    "chapter": "Chương 6",
+    "q": "Which type of wave travels around the earth by reflection?",
+    "opts": ["surface wave", "sky wave", "space wave", "all the above"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 415,
+    "chapter": "Chương 6",
+    "q": "Which type of wave is used for satellite communications?",
+    "opts": ["surface wave", "sky wave", "space wave", "all the above"],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 416,
+    "chapter": "Chương 6",
+    "q": "Choose the right answer to change the following sentence into passive voice: “A photodiode picks up rays from the remote control”",
+    "opts": [
+      "Rays is picked up by the remote control",
+      "Rays are picked up by a photodiode to the remote control",
+      "Rays from the remote control are picked up by a photodiode",
+      "Rays from the photodiode are picked up by the remote control"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 417,
+    "chapter": "Chương 6",
+    "q": "Choose the right answer to change the following sentence into passive voice: “These pulses switch on the LED”",
+    "opts": [
+      "The LED are switched on by these pulses",
+      "The LED is switched by these pulses",
+      "The LED is switched on by these pulses",
+      "The LED is by these pulses switched"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 418,
+    "chapter": "Chương 6",
+    "q": "Choose the right answer to change the following sentence into active voice: “The electrical pulses are converted by the LED into infra-red radiation”",
+    "opts": [
+      "The LED convert the electrical pulses into infra-red radiation",
+      "The LED converted the electrical pulses into infra-red radiation",
+      "The LED converts the electrical pulses into infra-red radiation",
+      "The LED is converting the electrical pulses into infra-red radiation"
+    ],
+    "a": 2,
+    "fixed": false
+  },
+  {
+    "id": 419,
+    "chapter": "Chương 6",
+    "q": "Choose the right answer to change the following sentence into active voice: “The projector is controlled by the signal from the remote control”",
+    "opts": [
+      "The signal from the remote control controlled the projector",
+      "The signal from the remote control controls the projector",
+      "The signal from the remote control control the projector",
+      "The remote control controls the projector signal"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 420,
+    "chapter": "Chương 6",
+    "q": "Choose the right answer to change the following sentence into active voice: “The projector is controlled by the signal from the remote control”",
+    "opts": [
+      "The signal from the remote control controlled the projector",
+      "The signal from the remote control controls the projector",
+      "The signal from the remote control control the projector",
+      "The remote control controls the projector signal"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 421,
+    "chapter": "Chương 6",
+    "q": "What is the name of the following element",
+    "opts": ["Resistor", "Diode", "Capacitor", "Transistor"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 422,
+    "chapter": "Chương 6",
+    "q": "What is a diode used for?",
+    "opts": [
+      "Resisting the current",
+      "Rectifying the current",
+      "Smoothing the current",
+      "Amplifying the current"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 423,
+    "chapter": "Chương 6",
+    "q": "What is the name of the following logic element",
+    "opts": ["AND", "NAND", "NOR", "OR"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 424,
+    "chapter": "Chương 6",
+    "q": "When A and B are High, what should be in the output?",
+    "opts": ["High", "Low", "Medium", "Current"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 425,
+    "chapter": "Chương 6",
+    "q": "What are the logic elements used in the diagram?",
+    "opts": [
+      "NOT, AND, NAND",
+      "NAND, NOT, OR",
+      "NAND, NOR, AND",
+      "OR, NOR, NOT"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 426,
+    "chapter": "Chương 6",
+    "q": "What should be in the output if A, B and C are High?",
+    "opts": ["High", "Low", "Medium", "Current"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 427,
+    "chapter": "Chương 6",
+    "q": "How can we connect the power to turn on the LED?",
+    "opts": [
+      "Connect the positive wire to the cathode and the negative to the anode",
+      "Connect the positive wire to the anode and the negative to the cathode",
+      "Connect the cathode to the anode",
+      "Connect"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 428,
+    "chapter": "Chương 6",
+    "q": "Which of the following does not affect resistance?",
+    "opts": ["Resistivity", "Mass", "Cross-sectional area", "Length"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 429,
+    "chapter": "Chương 6",
+    "q": "Which of the following is the most popular waveform?",
+    "opts": ["Square wave", "Sinusoidal", "Triangular", "Sawtooth"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 430,
+    "chapter": "Chương 6",
+    "q": "The charge in the capacitor is stored at the",
+    "opts": ["Terminals", "Plates", "Air", "Dielectric"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 431,
+    "chapter": "Chương 6",
+    "q": "An inductance of 1mH is",
+    "opts": ["0.01H", "0.001H", "0.10H", "0.0001H"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 432,
+    "chapter": "Chương 6",
+    "q": "An electric circuit contains",
+    "opts": [
+      "Passive elements",
+      "Active elements",
+      "Both active and passive elements",
+      "None of these"
+    ],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 433,
+    "chapter": "Chương 6",
+    "q": "When 2 resistors are connected in parallel across a DC source, greater current flows through the",
+    "opts": [
+      "higher resistance",
+      "lower resistance",
+      "higher wattage resistance",
+      "lower wattage resistance"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 434,
+    "chapter": "Chương 6",
+    "q": "Which of the following describes the action of a capacitor?",
+    "opts": [
+      "Opposes changes in current flow",
+      "Stores electrical energy",
+      "Creates a DC resistsance",
+      "Converts AC to DC"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 435,
+    "chapter": "Chương 6",
+    "q": "A semiconductor is an element with a valence of",
+    "opts": ["8", "4", "1", "2"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 436,
+    "chapter": "Chương 6",
+    "q": "Silicon that has been doped with a 3-impurity is called a",
+    "opts": [
+      "N type semiconductor",
+      "P type semiconductor",
+      "Intrinsic seminconductor",
+      "Extrinsic semiconductor"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 437,
+    "chapter": "Chương 6",
+    "q": "Silicon that has been doped with a 5-impurity is called a",
+    "opts": [
+      "P type semiconductor",
+      "N type semiconductor",
+      "Intrinsic seminconductor",
+      "Extrinsic semiconductor"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 438,
+    "chapter": "Chương 6",
+    "q": "Breadkdown in a semiconductor takes place",
+    "opts": [
+      "when forward current exceeds a certain value",
+      "when reverse bias exceeds a certain value",
+      "when potential barrier is reduced to zero",
+      "when forward bias exceeds a certain value"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 439,
+    "chapter": "Chương 6",
+    "q": "The semiconductor device that radiate light or utilize light are called",
+    "opts": [
+      "active devices",
+      "optoelectronic devices",
+      "passive devices",
+      "photoelectric devices"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 440,
+    "chapter": "Chương 6",
+    "q": "The resistivity of a conductor ……….. with an increase in temperature",
+    "opts": ["decreases", "increases", "remains the same", "becomes zero"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 441,
+    "chapter": "Chương 6",
+    "q": "Which element has 4 valence electrons?",
+    "opts": ["Conductor", "Semiconductor", "Insulator", "None of these"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 442,
+    "chapter": "Chương 6",
+    "q": "Which of the following has the least number of valence electrons?",
+    "opts": ["Semiconductor", "Conductor", "Insulator", "None of these"],
+    "a": 1,
+    "fixed": true
+  },
+  {
+    "id": 443,
+    "chapter": "Chương 6",
+    "q": "The unit of electrical energy is",
+    "opts": ["Joule", "Watt-second", "Kilowatt-hour", "All of these"],
+    "a": 3,
+    "fixed": true
+  },
+  {
+    "id": 444,
+    "chapter": "Chương 6",
+    "q": "An electron-volt (eV) is a unit of",
+    "opts": ["Charge", "Energy", "Potential difference", "Momentum"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 445,
+    "chapter": "Chương 6",
+    "q": "All matters are composed of",
+    "opts": ["Neutrons", "Atoms", "Electrons", "Particles"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 446,
+    "chapter": "Chương 6",
+    "q": "All magnetic field originates from",
+    "opts": [
+      "Iron atoms",
+      "Moving electric charge",
+      "Magnetic domain",
+      "Permanent magnets"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 447,
+    "chapter": "Chương 6",
+    "q": "The branch of engineering which deals with the magnetic effect of electric current is known as",
+    "opts": [
+      "Magnetism",
+      "Electromagnetism",
+      "Electrical engineering",
+      "Electronics engineering"
+    ],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 448,
+    "chapter": "Chương 6",
+    "q": "A substance that attracts pieces iron",
+    "opts": ["conductor", "semiconductor", "magnet", "all of the above"],
+    "a": 2,
+    "fixed": true
+  },
+  {
+    "id": 449,
+    "chapter": "Chương 6",
+    "q": "Which digit does the colour yellow denote on a resistor colour band?",
+    "opts": ["7", "4", "2", "3"],
+    "a": 1,
+    "fixed": false
+  },
+  {
+    "id": 450,
+    "chapter": "Chương 6",
+    "q": "What is the color code for a 4.7 kΩ resistor with 5% tolerance?",
+    "opts": [
+      "yellow-blue-red-gold",
+      "green-violet-red-gold",
+      "yellow-violet-red-gold",
+      "yellow-violet-orange-gold"
+    ],
+    "a": 2,
+    "fixed": false
+  }
+]

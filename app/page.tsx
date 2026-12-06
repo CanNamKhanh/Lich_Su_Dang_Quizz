@@ -1,15 +1,31 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import raw from "../data/questions.json";
+import lsd from "../data/lsd.json";
+import eng from "../data/english.json";
 
-type Raw = { id: number; chapter: string; q: string; opts: string[]; a: number; fixed: boolean };
+type Raw = {
+  id: number;
+  chapter: string;
+  q: string;
+  opts: string[];
+  a: number;
+  fixed: boolean;
+};
 type Opt = { t: string; ok: boolean };
 type Q = { id: number; chapter: string; q: string; opts: Opt[] };
 type Wrong = { q: Q; picked: number };
 
-const ALL = raw as Raw[];
-const CHAPTERS = ["Chương I", "Chương II", "Chương III"];
+const SUBJECTS = [
+  { key: "lsd", name: "Lịch sử Đảng", icon: "📚", data: lsd as Raw[] },
+  {
+    key: "en",
+    name: "Tiếng Anh chuyên ngành ĐTVT",
+    icon: "🔌",
+    data: eng as Raw[],
+  },
+];
+const chaptersOf = (d: Raw[]) => Array.from(new Set(d.map((x) => x.chapter)));
 const COUNTS = [10, 20, 50, 100, 0]; // 0 = tất cả
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
@@ -26,13 +42,26 @@ function build(src: Raw[], shuffleQ: boolean, shuffleO: boolean): Q[] {
   const list = shuffleQ ? shuffle(src) : src;
   return list.map((r) => {
     const opts = r.opts.map((t, i) => ({ t, ok: i === r.a }));
-    return { id: r.id, chapter: r.chapter, q: r.q, opts: shuffleO && !r.fixed ? shuffle(opts) : opts };
+    return {
+      id: r.id,
+      chapter: r.chapter,
+      q: r.q,
+      opts: shuffleO && !r.fixed ? shuffle(opts) : opts,
+    };
   });
 }
 
 export default function Page() {
   const [screen, setScreen] = useState<"home" | "quiz" | "result">("home");
+  const [subject, setSubject] = useState(SUBJECTS[0].key);
+  const ALL = SUBJECTS.find((s) => s.key === subject)!.data;
+  const CHAPTERS = chaptersOf(ALL);
   const [chapters, setChapters] = useState<string[]>(CHAPTERS);
+
+  const selectSubject = (key: string) => {
+    setSubject(key);
+    setChapters(chaptersOf(SUBJECTS.find((s) => s.key === key)!.data));
+  };
   const [count, setCount] = useState(20);
   const [shuffleQ, setShuffleQ] = useState(true);
   const [shuffleO, setShuffleO] = useState(true);
@@ -43,12 +72,18 @@ export default function Page() {
   const [score, setScore] = useState(0);
   const [wrongs, setWrongs] = useState<Wrong[]>([]);
 
-  const pool = useMemo(() => ALL.filter((q) => chapters.includes(q.chapter)), [chapters]);
+  const pool = useMemo(
+    () => ALL.filter((q) => chapters.includes(q.chapter)),
+    [ALL, chapters],
+  );
 
   const start = (src: Raw[] | Q[], fromWrong = false) => {
     let qs: Q[];
     if (fromWrong) {
-      qs = (src as Q[]).map((q) => ({ ...q, opts: shuffleO ? shuffle(q.opts) : q.opts }));
+      qs = (src as Q[]).map((q) => ({
+        ...q,
+        opts: shuffleO ? shuffle(q.opts) : q.opts,
+      }));
     } else {
       let s = src as Raw[];
       if (shuffleQ) s = shuffle(s);
@@ -65,7 +100,9 @@ export default function Page() {
   };
 
   const toggleChapter = (c: string) =>
-    setChapters((p) => (p.includes(c) ? (p.length > 1 ? p.filter((x) => x !== c) : p) : [...p, c]));
+    setChapters((p) =>
+      p.includes(c) ? (p.length > 1 ? p.filter((x) => x !== c) : p) : [...p, c],
+    );
 
   const q = questions[idx];
 
@@ -77,7 +114,7 @@ export default function Page() {
       if (q.opts[i].ok) setScore((s) => s + 1);
       else setWrongs((w) => [...w, { q, picked: i }]);
     },
-    [picked, q]
+    [picked, q],
   );
 
   const next = useCallback(() => {
@@ -95,7 +132,10 @@ export default function Page() {
     if (screen !== "quiz") return;
     const h = (e: KeyboardEvent) => {
       const k = e.key.toLowerCase();
-      const n = "1234".includes(k) && k.length === 1 ? Number(k) - 1 : "abcd".indexOf(k);
+      const n =
+        "1234".includes(k) && k.length === 1
+          ? Number(k) - 1
+          : "abcd".indexOf(k);
       if (k.length === 1 && n >= 0 && n < (q?.opts.length ?? 0)) choose(n);
       else if (k === "enter" || k === "arrowright") next();
     };
@@ -109,13 +149,30 @@ export default function Page() {
     return (
       <div className="wrap">
         <div className="card">
-          <h1>📚 Ôn thi Lịch sử Đảng</h1>
-          <p className="sub">Bộ câu hỏi trắc nghiệm · {ALL.length} câu</p>
+          <h1>📝 Ôn thi trắc nghiệm</h1>
+          <p className="sub">Chọn môn rồi bắt đầu làm bài</p>
+
+          <h2>Chọn môn</h2>
+          <div className="chips">
+            {SUBJECTS.map((s) => (
+              <button
+                key={s.key}
+                className={"chip" + (subject === s.key ? " on" : "")}
+                onClick={() => selectSubject(s.key)}
+              >
+                {s.icon} {s.name} ({s.data.length})
+              </button>
+            ))}
+          </div>
 
           <h2>Chọn chương</h2>
           <div className="chips">
             {CHAPTERS.map((c) => (
-              <button key={c} className={"chip" + (chapters.includes(c) ? " on" : "")} onClick={() => toggleChapter(c)}>
+              <button
+                key={c}
+                className={"chip" + (chapters.includes(c) ? " on" : "")}
+                onClick={() => toggleChapter(c)}
+              >
                 {c} ({ALL.filter((x) => x.chapter === c).length})
               </button>
             ))}
@@ -124,7 +181,11 @@ export default function Page() {
           <h2>Số câu</h2>
           <div className="chips">
             {COUNTS.map((n) => (
-              <button key={n} className={"chip" + (count === n ? " on" : "")} onClick={() => setCount(n)}>
+              <button
+                key={n}
+                className={"chip" + (count === n ? " on" : "")}
+                onClick={() => setCount(n)}
+              >
                 {n === 0 ? "Tất cả" : n}
               </button>
             ))}
@@ -132,11 +193,19 @@ export default function Page() {
 
           <h2>Tuỳ chọn</h2>
           <label className="toggle">
-            <input type="checkbox" checked={shuffleQ} onChange={(e) => setShuffleQ(e.target.checked)} />
+            <input
+              type="checkbox"
+              checked={shuffleQ}
+              onChange={(e) => setShuffleQ(e.target.checked)}
+            />
             Xáo trộn thứ tự câu hỏi
           </label>
           <label className="toggle">
-            <input type="checkbox" checked={shuffleO} onChange={(e) => setShuffleO(e.target.checked)} />
+            <input
+              type="checkbox"
+              checked={shuffleO}
+              onChange={(e) => setShuffleO(e.target.checked)}
+            />
             Xáo trộn đáp án
           </label>
 
@@ -162,7 +231,14 @@ export default function Page() {
           <h1>Kết quả</h1>
           <div className="ring-wrap">
             <svg width="160" height="160" viewBox="0 0 160 160">
-              <circle cx="80" cy="80" r={R} fill="none" stroke="var(--line)" strokeWidth="12" />
+              <circle
+                cx="80"
+                cy="80"
+                r={R}
+                fill="none"
+                stroke="var(--line)"
+                strokeWidth="12"
+              />
               <RingFg C={C} R={R} pct={pct} />
             </svg>
             <div className="ring-text">
@@ -173,12 +249,26 @@ export default function Page() {
             </div>
           </div>
           <p style={{ textAlign: "center", fontWeight: 600 }}>
-            {pct >= 90 ? "🎉 Xuất sắc!" : pct >= 70 ? "👍 Khá tốt!" : pct >= 50 ? "💪 Cố thêm chút nữa!" : "📖 Cần ôn thêm nhé!"}
+            {pct >= 90
+              ? "🎉 Xuất sắc!"
+              : pct >= 70
+                ? "👍 Khá tốt!"
+                : pct >= 50
+                  ? "💪 Cố thêm chút nữa!"
+                  : "📖 Cần ôn thêm nhé!"}
           </p>
 
           <div className="stack">
             {wrongs.length > 0 && (
-              <button className="btn" onClick={() => start(wrongs.map((w) => w.q), true)}>
+              <button
+                className="btn"
+                onClick={() =>
+                  start(
+                    wrongs.map((w) => w.q),
+                    true,
+                  )
+                }
+              >
                 Làm lại {wrongs.length} câu sai
               </button>
             )}
@@ -191,11 +281,17 @@ export default function Page() {
             <>
               <h2>Các câu làm sai</h2>
               {wrongs.map((w, i) => (
-                <div className="wrong-item" key={i} style={{ animationDelay: `${Math.min(i, 10) * 40}ms` }}>
+                <div
+                  className="wrong-item"
+                  key={i}
+                  style={{ animationDelay: `${Math.min(i, 10) * 40}ms` }}
+                >
                   <div className="q-tag">
                     Câu {w.q.id} · {w.q.chapter}
                   </div>
-                  <div style={{ whiteSpace: "pre-line", fontWeight: 600 }}>{w.q.q}</div>
+                  <div style={{ whiteSpace: "pre-line", fontWeight: 600 }}>
+                    {w.q.q}
+                  </div>
                   <div className="b">✗ {w.q.opts[w.picked].t}</div>
                   <div className="a">✓ {w.q.opts.find((o) => o.ok)!.t}</div>
                 </div>
@@ -219,7 +315,9 @@ export default function Page() {
           <span>
             Câu {idx + 1}/{total}
           </span>
-          <span>✓ {score} · ✗ {wrongs.length}</span>
+          <span>
+            ✓ {score} · ✗ {wrongs.length}
+          </span>
         </div>
         <div className="bar">
           <div style={{ width: `${(done / total) * 100}%` }} />
@@ -256,26 +354,33 @@ export default function Page() {
 
         {picked !== null && (
           <>
-            <div className={"msg " + (noAns ? "" : q.opts[picked].ok ? "ok" : "bad")}>
+            <div
+              className={
+                "msg " + (noAns ? "" : q.opts[picked].ok ? "ok" : "bad")
+              }
+            >
               {noAns
                 ? "⚠️ Câu này chưa có đáp án trong dữ liệu (không tính điểm)"
                 : q.opts[picked].ok
-                ? "✅ Chính xác!"
-                : "❌ Chưa đúng — đáp án đúng đã được tô xanh"}
+                  ? "✅ Chính xác!"
+                  : "❌ Chưa đúng — đáp án đúng đã được tô xanh"}
             </div>
             <button className="btn" onClick={next}>
               {isLast ? "Xem kết quả" : "Câu tiếp theo →"}
             </button>
           </>
         )}
-        <div className="hint">Phím tắt: A–D / 1–4 để chọn · Enter để sang câu</div>
+        <div className="hint">
+          Phím tắt: A–D / 1–4 để chọn · Enter để sang câu
+        </div>
       </div>
 
       <div style={{ marginTop: 12 }}>
         <button
           className="btn ghost"
           onClick={() => {
-            if (confirm("Thoát bài làm và quay về trang chủ?")) setScreen("home");
+            if (confirm("Thoát bài làm và quay về trang chủ?"))
+              setScreen("home");
           }}
         >
           Thoát
