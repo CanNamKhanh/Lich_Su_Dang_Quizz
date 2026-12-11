@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import lsd from "../data/lsd.json";
 import eng from "../data/english.json";
+import lsdHDU from "../data/lsdHDU.json"; // Xóa sau 13/12
 
 type Raw = {
   id: number;
@@ -18,6 +19,12 @@ type Wrong = { q: Q; picked: number };
 
 const SUBJECTS = [
   { key: "lsd", name: "Lịch sử Đảng", icon: "📚", data: lsd as Raw[] },
+  {
+    key: "lsdHDU",
+    name: "Lịch sử Đảng (Đại Học Hải Dương)",
+    icon: "📚",
+    data: lsdHDU as Raw[],
+  }, // Xóa sau 13/12
   {
     key: "en",
     name: "Tiếng Anh chuyên ngành ĐTVT",
